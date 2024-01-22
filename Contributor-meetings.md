@@ -10,6 +10,8 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 # Trino Gateway dev sync, 24 Jan 2024
 
+6am PST
+
 **Topics**
 
 * Recent code changes towards version 5 release
