@@ -19,6 +19,7 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * New UI
 * Docker container work
 * Java 17 or migrating to Java 21
+* Trino cluster healthcheck design
 
 **Attendees**
 
