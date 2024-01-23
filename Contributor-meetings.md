@@ -20,6 +20,8 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Docker container work
 * Java 17 or migrating to Java 21
 * Trino cluster healthcheck design
+* Improve Trino JDBC driver usage
+* Dependency cleanup
 
 **Attendees**
 
