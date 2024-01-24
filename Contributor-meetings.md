@@ -25,7 +25,7 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Attendees**
 
-Manfred Moser(host), Will Morrison, 
+@mosabua, @willmostly, 
 
 **Notes and action items**
 
