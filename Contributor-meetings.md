@@ -25,10 +25,9 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Attendees**
 
-@mosabua, @willmostly, [dprophet](https://github.com/dprophet)
+[mosabua](https://github.com/mosabua), [willmostly](https://github.com/willmostly), [dprophet](https://github.com/dprophet), [andythsu](https://github.com/andythsu), [vishalya](https://github.com/vishalya), [Chaho12](https://github.com/Chaho12), [nil1729](https://github.com/nil1729), 
 
 **Notes and action items**
-
 
 # Prior events
 
