@@ -12,7 +12,7 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 6am PST
 
-**Topics** 
+**Proposed topics** 
 
 to be determined
 
@@ -21,7 +21,7 @@ to be determined
 
 6am PST
 
-**Topics**
+**Proposed topics**
 
 * Recent code changes towards version 5 release
 * Onboarding new maintainers
@@ -38,7 +38,7 @@ to be determined
 
 **Notes, action items, decisions**
 
-* Round of introduction
+* Round of introductions from everyone including current status/tasks
 * Discussed plans towards next releases
   * Reached agreement to merge OAuth2 PR and then cut release 5
   * Docker, new UI, Oracle and others all afte
