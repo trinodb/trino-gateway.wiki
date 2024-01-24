@@ -34,7 +34,7 @@ to be determined
 
 **Attendees**
 
-[mosabua](https://github.com/mosabua), [willmostly](https://github.com/willmostly), [dprophet](https://github.com/dprophet), [andythsu](https://github.com/andythsu), [vishalya](https://github.com/vishalya), [Chaho12](https://github.com/Chaho12), [nil1729](https://github.com/nil1729), 
+[mosabua](https://github.com/mosabua), [willmostly](https://github.com/willmostly), [dprophet](https://github.com/dprophet), [andythsu](https://github.com/andythsu), [vishalya](https://github.com/vishalya), [Chaho12](https://github.com/Chaho12), [nil1729](https://github.com/nil1729), [sajjoseph](https://github.com/sajjoseph)
 
 **Notes, action items, decisions**
 
