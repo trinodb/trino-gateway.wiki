@@ -8,6 +8,15 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Events are announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page or during the meeting
 
+# Trino Gateway dev sync, 7 Feb 2024
+
+6am PST
+
+**Topics** 
+
+to be determined
+
+
 # Trino Gateway dev sync, 24 Jan 2024
 
 6am PST
@@ -27,7 +36,25 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 [mosabua](https://github.com/mosabua), [willmostly](https://github.com/willmostly), [dprophet](https://github.com/dprophet), [andythsu](https://github.com/andythsu), [vishalya](https://github.com/vishalya), [Chaho12](https://github.com/Chaho12), [nil1729](https://github.com/nil1729), 
 
-**Notes and action items**
+**Notes, action items, decisions**
+
+* Round of introduction
+* Discussed plans towards next releases
+  * Reached agreement to merge OAuth2 PR and then cut release 5
+  * Docker, new UI, Oracle and others all afte
+* Onboarding for subproject maintainers in progress
+* Agreed to move to Java 21 soon, need to verify dependencies and functionality, and update deps
+* Discussed plans for docs to move to sphinx and github pages over time
+* Agreed to look at new UI and move towards it after review and some testing
+* Agreed to work towards pluggable router policies
+* Did not find time to talk about cluster healthcheck design and distributed healthchecks
+* Agreed to use github issues for roadmapping and discussion about design for new features
+* Agreed to have separate meetings and discussion for specific topics as needed
+* Agreed to use trino-gateway-dev channel for communication
+* Agreed that meeting time and schedule every two weeks is good
+* Project will work towards smarter routing with explain plan/cost, client tags and other approaches, specific cluster only routing for oauth
+* Discussed need for metadata caching to tackle traffic very noisy BI tools, considering this to also be in scope of the project
+* Discussed deployment modes with cold-standby vs multiple stateless nodes and will work on details more
 
 # Prior events
 
