@@ -41,7 +41,7 @@ to be determined
 * Round of introductions from everyone including current status/tasks
 * Discussed plans towards next releases
   * Reached agreement to merge OAuth2 PR and then cut release 5
-  * Docker, new UI, Oracle and others all afte
+  * Docker, new UI, Oracle and others all after the release
 * Onboarding for subproject maintainers in progress
 * Agreed to move to Java 21 soon, need to verify dependencies and functionality, and update deps
 * Discussed plans for docs to move to sphinx and github pages over time
