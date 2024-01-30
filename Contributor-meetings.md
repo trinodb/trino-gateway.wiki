@@ -14,7 +14,8 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Proposed topics** 
 
-to be determined
+* Documentation setup (MkDocs, Docusaurus, ..?)
+
 
 
 # Trino Gateway dev sync, 24 Jan 2024
