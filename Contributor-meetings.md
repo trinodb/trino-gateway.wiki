@@ -15,8 +15,9 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 **Proposed topics** 
 
 * Documentation setup (MkDocs, Docusaurus, ..?)
-
-
+* PR reviews and status
+* Docker setup and container image
+* Next release
 
 # Trino Gateway dev sync, 24 Jan 2024
 
