@@ -8,6 +8,12 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Events are announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page or during the meeting
 
+# Trino Gateway dev sync, 21 Feb 2024
+
+6am PST
+
+**Proposed topics** 
+
 # Trino Gateway dev sync, 7 Feb 2024
 
 6am PST
@@ -27,11 +33,12 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 **Notes, action items, decisions**
 
 * Round of introductions from everyone including current status/tasks
-* Discussion of current ongoing PRs
+* Discussion of current ongoing PRs, various reviews and rebases are in progress, we will try to get as many done as possible before we cut new release
 * Java 21 discussion - decided to cut at least version 6 and 7 before we go to Java 21, no current benefit to move
 * New UI - decided to ensure testing of the new UI is done by a number of contributors before we merge
 * Trino Gateway Healthcheck - filed issue, we should add Dropwizard standard healthcheck and then use it for container start
 * Trino healthcheck and cluster status - discussed approach since a healthy cluster must have at least one worker and the current REST endpoints dont show that info, mosabua to talk with Trino maintainers about potentially adding another public endpoint or expand /v1/status or /v1/info with worker count or so, for now we will potentially have to use UI endpoint (and need to figure out authentication with that) or use JDBC or something else
+* Plan for new release after some more merges, definitely before next sync
 
 # Trino Gateway dev sync, 24 Jan 2024
 
