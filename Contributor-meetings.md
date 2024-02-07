@@ -19,6 +19,20 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Docker setup and container image
 * Next release
 
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua), [willmostly](https://github.com/willmostly), [dprophet](https://github.com/dprophet), [andythsu](https://github.com/andythsu), [vishalya](https://github.com/vishalya), [Chaho12](https://github.com/Chaho12), [sbernauer](https://github.com/sbernauer), [soenkeliebau](https://github.com/soenkeliebau), [rdsarvar](https://github.com/rdsarvar)
+
+**Notes, action items, decisions**
+
+* Round of introductions from everyone including current status/tasks
+* Discussion of current ongoing PRs
+* Java 21 discussion - decided to cut at least version 6 and 7 before we go to Java 21, no current benefit to move
+* New UI - decided to ensure testing of the new UI is done by a number of contributors before we merge
+* Trino Gateway Healthcheck - filed issue, we should add Dropwizard standard healthcheck and then use it for container start
+* Trino healthcheck and cluster status - discussed approach since a healthy cluster must have at least one worker and the current REST endpoints dont show that info, mosabua to talk with Trino maintainers about potentially adding another public endpoint or expand /v1/status or /v1/info with worker count or so, for now we will potentially have to use UI endpoint (and need to figure out authentication with that) or use JDBC or something else
+
 # Trino Gateway dev sync, 24 Jan 2024
 
 6am PST
