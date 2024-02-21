@@ -8,6 +8,14 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Events are announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page or during the meeting
 
+# Trino Gateway dev sync, Mar 2024
+
+6am PST
+
+**Proposed topics** 
+
+* Upgrade to Java 21 now ? https://github.com/trinodb/trino-gateway/pull/225
+
 # Trino Gateway dev sync, 21 Feb 2024
 
 6am PST
