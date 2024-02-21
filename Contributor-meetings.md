@@ -8,11 +8,13 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Events are announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page or during the meeting
 
-# Trino Gateway dev sync, Mar 2024
+# Trino Gateway dev sync, 6 Mar 2024
 
 6am PST
 
-**Proposed topics** 
+**Attendees**
+
+**Topics, notes, action items, decisions** 
 
 * Upgrade to Java 21 now ? https://github.com/trinodb/trino-gateway/pull/225
 
@@ -25,7 +27,20 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Trino Gateway 6 is out, including first docker container
 * Congrats to our new subproject maintainers
 * Report from PoC with MkDocs
-* 
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua), [willmostly](https://github.com/willmostly), [dprophet](https://github.com/dprophet), [vishalya](https://github.com/vishalya), [Chaho12](https://github.com/Chaho12), [sbernauer](https://github.com/sbernauer),  [rdsarvar](https://github.com/rdsarvar)
+
+**Notes, action items, decisions**
+
+* Chat about about Trino healthcheck REST endpoind, mosabua to follow up with Trino maintainers
+* Decided to put focus on pluggable policies and the PR from vishalya before we implement further routing policies
+* New UI testing went well as reported by Chaho12 and vishalya, decided to work with contributor to get to merge
+* Discussed impact on Oracle support (and in general) of the refactor from ActiveJDBC to JDBI, will continue refactor and figure out specific solution
+* State management for multipole instances - to be determined but probably via database, maybe add Redis as supported backend, no current task 
+* Discussion about automatic retry of queries in the future, will need storage of submitted queries and state, and more, will work on that at a later stage
+* Trino LB demo and lots of good discussion with sbernauer, for example scripted polices via some JVM scripting support
 
 # Trino Gateway dev sync, 7 Feb 2024
 
