@@ -22,18 +22,15 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 6am PST
 
-**Proposed topics** 
-
-* Trino Gateway 6 is out, including first docker container
-* Congrats to our new subproject maintainers
-* Report from PoC with MkDocs
-
 **Attendees**
 
 [mosabua](https://github.com/mosabua), [willmostly](https://github.com/willmostly), [dprophet](https://github.com/dprophet), [vishalya](https://github.com/vishalya), [Chaho12](https://github.com/Chaho12), [sbernauer](https://github.com/sbernauer),  [rdsarvar](https://github.com/rdsarvar)
 
 **Notes, action items, decisions**
 
+* Trino Gateway 6 is out, including first docker container
+* Congrats to our new subproject maintainers willmostly, vishalya, and Chaho12
+* Report from PoC with MkDocs
 * Chat about about Trino healthcheck REST endpoind, mosabua to follow up with Trino maintainers
 * Decided to put focus on pluggable policies and the PR from vishalya before we implement further routing policies
 * New UI testing went well as reported by Chaho12 and vishalya, decided to work with contributor to get to merge, authentication will have to become optional
