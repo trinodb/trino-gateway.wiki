@@ -2,11 +2,11 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 # General information
 
-* Virtual meetings are held every second Wednesday, 6am PST
-* Contact Manfred Moser on [Trino slack](https://trino.io/slack) for an invite 
+* Virtual meetings are held every second Wednesday, 6am PST.
 * Anyone can attend. 
-* Events are announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
-* Topics can be suggested prior to the event by updating this page or during the meeting
+* Contact Manfred Moser on [Trino slack](https://trino.io/slack) for an invite. 
+* Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
+* Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
 # Trino Gateway dev sync, 6 Mar 2024
 
