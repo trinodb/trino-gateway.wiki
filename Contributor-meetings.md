@@ -36,7 +36,7 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 * Chat about about Trino healthcheck REST endpoind, mosabua to follow up with Trino maintainers
 * Decided to put focus on pluggable policies and the PR from vishalya before we implement further routing policies
-* New UI testing went well as reported by Chaho12 and vishalya, decided to work with contributor to get to merge
+* New UI testing went well as reported by Chaho12 and vishalya, decided to work with contributor to get to merge, authentication will have to become optional
 * Discussed impact on Oracle support (and in general) of the refactor from ActiveJDBC to JDBI, will continue refactor and figure out specific solution
 * State management for multipole instances - to be determined but probably via database, maybe add Redis as supported backend, no current task 
 * Discussion about automatic retry of queries in the future, will need storage of submitted queries and state, and more, will work on that at a later stage
