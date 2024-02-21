@@ -14,6 +14,11 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Proposed topics** 
 
+* Trino Gateway 6 is out, including first docker container
+* Congrats to our new subproject maintainers
+* Report from PoC with MkDocs
+* 
+
 # Trino Gateway dev sync, 7 Feb 2024
 
 6am PST
@@ -24,7 +29,6 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * PR reviews and status
 * Docker setup and container image
 * Next release
-
 
 **Attendees**
 
