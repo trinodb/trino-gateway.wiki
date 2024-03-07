@@ -8,7 +8,7 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
-# Trino Gateway dev sync, 6 Mar 2024
+# Trino Gateway dev sync, 20 Mar 2024
 
 6am PST
 
@@ -16,7 +16,30 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Topics, notes, action items, decisions** 
 
-* Upgrade to Java 21 now ? https://github.com/trinodb/trino-gateway/pull/225
+* Upgrade to Java 21 after 7 release ? https://github.com/trinodb/trino-gateway/pull/225
+
+
+# Trino Gateway dev sync, 6 Mar 2024
+
+6am PST
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua), [willmostly](https://github.com/willmostly), [vishalya](https://github.com/vishalya), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), [oneonestar](https://github.com/oneonestar), [alaturqua])(https://github.com/alaturqua)
+
+**Topics, notes, action items, decisions** 
+
+* Discussed [UI PR](https://github.com/trinodb/trino-gateway/pull/116), decided to potentially merge after final review, probably ready to merge
+* Discussed [v1/info PR](https://github.com/trinodb/trino-gateway/pull/264), mosabua to review and potentially merge, also discussed potential changes in Trino itself for that end point and wish for more info from a Trino endpoint such as GC pauses, memory and CPU pressure, nubmer of workers and more, mosabua to talk to others
+* Query Id extraction PR is ready, willmostly will add javadoc and merge
+* Cookie based routing needs reviews, mosabua will look
+* Configurable routing modules - vishalya will update PR to get ready
+* mosabua to start doc to assemble ideas for cluster health data
+* oneonestar lead discussion around support for certificate auth, mosabua and others to chime in on issue
+* future feature "query retry" needs design doc or ticket and more, needs to be initiated 
+* sql rewriting comes up as feature request, potentially good to expose SPI for others to add whatever rewriting they need, mosabua to start issue for gathering use cases and more
+* Topic of preprocessing of query for better routing rules was discussed, definitely interesting future feature, potentially share parse tree
+* Topic of result caching with redis and/or object storage as cache was discussed, mosabua and willmostly to continue discussion with other
 
 # Trino Gateway dev sync, 21 Feb 2024
 
