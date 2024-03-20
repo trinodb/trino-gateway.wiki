@@ -28,6 +28,7 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * mosabua to set up topics in docs for production deployment requirements and tips
 * vishalya to start rate limiting high level discussion 
 * mosabua to follow up about https://github.com/trinodb/trino/issues/21026 at contributor call and in general
+* mosabua to plan for faster follow up Trino Gateway 8 release and higher cadence going forward
 
 # Trino Gateway dev sync, 6 Mar 2024
 
