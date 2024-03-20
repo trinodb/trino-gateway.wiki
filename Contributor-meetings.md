@@ -14,15 +14,20 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Attendees**
 
-[mosabua](https://github.com/mosabua),
+[mosabua](https://github.com/mosabua), [vishalya](https://github.com/vishalya), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), [oneonestar](https://github.com/oneonestar), [wendigo](https://github.com/wendigo), [nineinchnick](https://github.com/nineinchnick)
 
 **Topics, notes, action items, decisions** 
 
-* 7 release about to be cut
-* Upgrade to Java 21 after 7 release ? https://github.com/trinodb/trino-gateway/pull/225
-* doc content and site - no progress https://github.com/trinodb/trino-gateway/pull/254
-* email notification PR - https://github.com/trinodb/trino-gateway/pull/244
-
+* Trino Gateway 7 release about to be cut, release notes and codebase are ready
+* Agreed to upgrade to Java 21 after 7 release - https://github.com/trinodb/trino-gateway/pull/225
+* Doc content and site use has no progress, but work will continue soon https://github.com/trinodb/trino-gateway/pull/254
+* Email notification PR needs update and review - https://github.com/trinodb/trino-gateway/pull/244
+* Once new release is available, andythsu will provide feedback about production usage
+* Agreed to get router module PR merged right after 7 is cut - https://github.com/trinodb/trino-gateway/pull/98
+* Agreed to get ActiveJDBC removal/JDBI refactor merged right after 7 is cut - https://github.com/trinodb/trino-gateway/pull/287
+* mosabua to set up topics in docs for production deployment requirements and tips
+* vishalya to start rate limiting high level discussion 
+* mosabua to follow up about https://github.com/trinodb/trino/issues/21026 at contributor call and in general
 
 # Trino Gateway dev sync, 6 Mar 2024
 
