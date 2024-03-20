@@ -16,7 +16,11 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Topics, notes, action items, decisions** 
 
+
+* 7 release about to be cut
 * Upgrade to Java 21 after 7 release ? https://github.com/trinodb/trino-gateway/pull/225
+* doc content and site - no progress https://github.com/trinodb/trino-gateway/pull/254
+* email notification PR - https://github.com/trinodb/trino-gateway/pull/244
 
 
 # Trino Gateway dev sync, 6 Mar 2024
