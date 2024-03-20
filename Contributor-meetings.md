@@ -14,8 +14,9 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Attendees**
 
-**Topics, notes, action items, decisions** 
+[mosabua](https://github.com/mosabua),
 
+**Topics, notes, action items, decisions** 
 
 * 7 release about to be cut
 * Upgrade to Java 21 after 7 release ? https://github.com/trinodb/trino-gateway/pull/225
