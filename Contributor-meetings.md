@@ -24,7 +24,7 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Email notification PR needs update and review - https://github.com/trinodb/trino-gateway/pull/244
 * Once new release is available, andythsu will provide feedback about production usage
 * Agreed to get router module PR merged right after 7 is cut - https://github.com/trinodb/trino-gateway/pull/98
-* Agreed to get ActiveJDBC removal/JDBI refactor merged right after 7 is cut - https://github.com/trinodb/trino-gateway/pull/287
+* Agreed to get ActiveJDBC removal/JDBI refactor merged right after 7 is cut - https://github.com/trinodb/trino-gateway/pull/284 and https://github.com/trinodb/trino-gateway/pull/287
 * mosabua to set up topics in docs for production deployment requirements and tips
 * vishalya to start rate limiting high level discussion 
 * mosabua to follow up about https://github.com/trinodb/trino/issues/21026 at contributor call and in general
