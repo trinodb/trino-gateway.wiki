@@ -14,12 +14,20 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Attendees**
 
+[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), [oneonestar](https://github.com/oneonestar), [willmostly](https://github.com/willmostly)
+
 **Topics, notes, action items, decisions** 
 
 * Trino Gateway 7 release done, working towards 8 soon
-* JDBI refactor
-* HTTPS issue
-* Client host redirect PR in Trino
+
+* HTTPS issue, agreed to merge before 8
+* Client host redirect PR in Trino - oneonestar mentioned that this is not yet ready, mosabua mentioned it might therefore not make it for Trino 444, @electrum will review
+* Agreed to merge router module PR, and get separate PR to follow up on code style
+* JDBI refactor - reviewed now, agreed to merge after router module
+* mosabua to drive HTTPS PR to merge https://github.com/trinodb/trino-gateway/pull/263
+* mosabua to replace https://github.com/trinodb/trino-gateway/pull/217/ with Trino config tips section
+* andythsu will get release 7 in prod soon and share info
+* Chaho12 updated quickstart PR, mosabua to finalize https://github.com/trinodb/trino-gateway/pull/247
 
 # Trino Gateway dev sync, 20 Mar 2024
 
