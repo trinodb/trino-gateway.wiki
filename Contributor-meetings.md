@@ -19,7 +19,6 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 **Topics, notes, action items, decisions** 
 
 * Trino Gateway 7 release done, working towards 8 soon
-
 * HTTPS issue, agreed to merge before 8
 * Client host redirect PR in Trino - oneonestar mentioned that this is not yet ready, mosabua mentioned it might therefore not make it for Trino 444, @electrum will review
 * Agreed to merge router module PR, and get separate PR to follow up on code style, done by mosabua
