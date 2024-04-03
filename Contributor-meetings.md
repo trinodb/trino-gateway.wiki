@@ -8,6 +8,19 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
+# Trino Gateway dev sync, 3 Apr 2024
+
+6am PST
+
+**Attendees**
+
+**Topics, notes, action items, decisions** 
+
+* Trino Gateway 7 release done, working towards 8 soon
+* JDBI refactor
+* HTTPS issue
+* Client host redirect PR in Trino
+
 # Trino Gateway dev sync, 20 Mar 2024
 
 6am PST
