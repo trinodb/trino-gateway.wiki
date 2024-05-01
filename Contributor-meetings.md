@@ -44,6 +44,7 @@ The Trino Gateway project organizes regular meetings with contributors to improv
   * andythsu will create issue and close existing PR
 * mosabua to potentially replace https://github.com/trinodb/trino-gateway/pull/263
 * Docs site still in progress with mosabua
+  * we are looking to get more details for deployment advice
 
 # Trino Gateway dev sync, 3 Apr 2024
 
