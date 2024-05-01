@@ -36,6 +36,7 @@ The Trino Gateway project organizes regular meetings with contributors to improv
   * first effort in https://github.com/trinodb/trino-gateway/pull/325
   * more to come, also including info of queried catalogs, schemas, and more
   * in future potentially around query plan data including cost and query shape 
+  * also discussed trino2trino connector and concluded that the two separate efforts are related and complimentary, so we will pursue both
 * Cluster status
   * Related to https://github.com/trinodb/trino-gateway/pull/163
   * Need to support multiple Trino Gateway instances
