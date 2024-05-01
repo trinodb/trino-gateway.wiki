@@ -14,6 +14,8 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Attendees**
 
+[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), [willmostly](https://github.com/willmostly), [dprophet](https://github.com/dprophet), [vishalya](https://github.com/vishalya)
+
 **Topics, notes, action items, decisions** 
 
 * Anything required before Trino Gateway 8 release
@@ -24,7 +26,7 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Attendees**
 
-[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), [oneonestar](https://github.com/oneonestar), [willmostly](https://github.com/willmostly)
+[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), [willmostly](https://github.com/willmostly), [vishalya](https://github.com/vishalya),
 
 **Topics, notes, action items, decisions** 
 
