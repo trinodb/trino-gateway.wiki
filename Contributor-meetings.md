@@ -18,7 +18,26 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Topics, notes, action items, decisions** 
 
-* Anything required before Trino Gateway 8 release
+* Discussion around Trino Gateway 8 release
+  * Decided to release asap even if helm chart and other changes don't make it in
+  * mosabua to update release notes and get things ready to work with martint
+* Airlift as base
+  * work ongoing
+  * required to get plugin system off the ground
+  * also required for OpenTelemetry integration
+* Discussion around smarter routing based on query and security info
+  * definitely something we are working towards, 
+  * first effort in https://github.com/trinodb/trino-gateway/pull/325
+  * more to come, also including info of queried catalogs, schemas, and more
+  * in future potentially around query plan data including cost and query shape 
+* Cluster status
+  * Related to https://github.com/trinodb/trino-gateway/pull/163
+  * Need to support multiple Trino Gateway instances
+  * Store status in db and cache on nodes
+  * willmorrison walked through example guava cache code
+  * andythsu will create issue and close existing PR
+* mosabua to potentially replace https://github.com/trinodb/trino-gateway/pull/263
+* Docs site still in progress with mosabua
 
 # Trino Gateway dev sync, 3 Apr 2024
 
