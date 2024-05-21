@@ -14,6 +14,7 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 * Trino Gateway 8 and 9 releases, plan towards 10
 * Documentation improvements
+* [#222 Trino gateway health state design](https://github.com/trinodb/trino-gateway/issues/222)
 
 **Attendees**
 
