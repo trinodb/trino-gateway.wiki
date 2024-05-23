@@ -12,11 +12,39 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 6am PST
 
+**Attendees**
+
+[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), [willmostly](https://github.com/willmostly), [vishalya](https://github.com/vishalya), [oneonestar](https://github.com/oneonestar), [rdsarvar](https://github.com/rdsarvar)
+
+**Topics, notes, action items, decisions** 
+
 * Trino Gateway 8 and 9 releases, plan towards 10
 * Documentation improvements
-* [#222 Trino gateway health state design](https://github.com/trinodb/trino-gateway/issues/222)
-
-**Attendees**
+* Discussed [#222 Trino gateway health state design](https://github.com/trinodb/trino-gateway/issues/222)
+  * Decided to proceed with separate in-memory status per instance for now, andythsu will work on PR 
+  * Second step to add to UI
+  * Also add JMX mbean
+  * Openmetrics to follow when airlift refactor allows openmetrics easily, will need config like in Trino
+* Debate about terms "Backends" vs "Trino clusters"
+  * Decided as team to refactor over time to use the term "Trino clusters" instead of "Backends"
+  * We will implement this in the codebase and the docs
+* Query details extraction PR, willmostly
+  * Trino 445 and airlift upgrade caused issues due to transient jetty upgrade, will back out and do that separately later
+  * General advice from mosabua - keep PRs smaller to enable easier reviews and prevent scope creep
+* willmostly asked about helm chart PR - mosabua already reviewed and approved
+* Docs update will proceed with focus on installation and cleanup, mosabua to help
+* vishalya working towards getting 9 release into prod
+* vishalya reviewing sql parsing PR from willmostly
+* vishalya mentioned small UI bugs
+   * we need to file issues and then also learn more react and familiarize ourselves with codebase
+   * andythsu and mosabua to look a bit
+   * mosabua to also pull in Peng (orig author of UI)
+* Trino Contributor Congregration - team to collaborate on overview and roadmap deck
+   * Manfred to start deck
+* oneonestar found some  oauth/oidc security issue and created fix PRs, mosabua to review and work towards merge before 10 release, further testing can be done by others after merge easier
+* oneonestar mentioned issue that currently two ports are used for UI and API separately, airlift does not support that
+  * team agreed that collapsing it all into one port is fine
+  * reason is most likely historical to separate security concerns, but we now have authentication so no problem
 
 # Trino Gateway dev sync, 15 May 2024
 
