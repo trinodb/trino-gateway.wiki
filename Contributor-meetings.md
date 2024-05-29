@@ -12,6 +12,10 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 6am PST
 
+* Release 10 planning
+* Slide deck for Trino Contributor Congregation
+
+
 # Trino Gateway dev sync, 22 May 2024
 
 6am PST
