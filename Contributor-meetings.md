@@ -12,60 +12,47 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 6am PST
 
+* Review and discussion of slide deck for TCC
+
+# Trino Gateway dev sync, 29 May 2024
+
+6am PST
+
 **Attendees**
 
 [mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), [willmostly](https://github.com/willmostly), [vishalya](https://github.com/vishalya), [oneonestar](https://github.com/oneonestar), [rdsarvar](https://github.com/rdsarvar)
 
 **Topics, notes, action items, decisions** 
 
-
-Will - discuss https://github.com/trinodb/trino-gateway/pull/263
-
-manfred to close with comment/explanation
-
-we will collapse into 1 port with airlift refactor
- and release 10 afterwards
-
-explaination of paths and extrawhitelist path
-
-decided to use a common path in Trino Gateway TGW that separates paths from Trino ones
-
-/tgw/ui
-/tgw/api
-inverse logic
-to be done after 10 release since thats a big change
-
-
-jaeho
-
-two issues discussed
-
-Vishal
-
-no issues with release 9
-https://github.com/trinodb/trino-gateway/pull/360
-
-review process request PR from Will - https://github.com/trinodb/trino-gateway/pull/325
-
-Andy
-
-pending status PR needs review, probably Jaehoo
-
-/v1/info
-/v1/status
- - chat with MD2 about active workers and query count or active query
-at TCC maybe, add to deck
-
-Star
-
-airlift, ready for review hopefully next week, merge window consideration
-
-
-
-
 * Release 10 planning
+   * airlift refactor ideally hit before
 * Slide deck for Trino Contributor Congregation
-
+   * Manfred created deck, team will edit together and review in next sync
+   * ping Manfred for access
+* Discussed the issue around HTTPS and separate port https://github.com/trinodb/trino-gateway/pull/263
+   * mentioned by Will
+   * decided to close in favour of using only one HTTP port in airlift refactor and hence close this PR.
+   * Manfred has done that now
+   * Basically will be fixed in release 10
+* Discussed how we have context paths for Trino and Trino Gateway that overlap
+   * Explained paths and extrawhitelist paths configuration
+   * Decided to move to specific context for Trino Gateway in the longer run
+   * For example /tgw/ui and /tgw/api and so on
+   * And then assume all others have to be passed through
+   * But that is a larger refactor for later (after airlift refactor and such)
+* Vishal reports that release 9 is working well in production
+* Decided to file issues for UI problems
+   * so we can track and work on the
+   * and also ping Peng in these issues
+* Andy and Jaeho to work on pending state PR for review and merge 
+   * https://github.com/trinodb/trino-gateway/pull/360
+* Vishal and Will to work on Process Request PR
+   * https://github.com/trinodb/trino-gateway/pull/325
+* manfred to add discussion topic for TCC
+   * unauthenticated Trino rest endpoint with number of workers and active queries - done
+* Star will work on airlift removal soon
+   * requesting merge hold 
+   * hopefully ready for review next week
 
 # Trino Gateway dev sync, 22 May 2024
 
