@@ -12,6 +12,57 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 6am PST
 
+**Attendees**
+
+[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), [willmostly](https://github.com/willmostly), [vishalya](https://github.com/vishalya), [oneonestar](https://github.com/oneonestar), [rdsarvar](https://github.com/rdsarvar)
+
+**Topics, notes, action items, decisions** 
+
+
+Will - discuss https://github.com/trinodb/trino-gateway/pull/263
+
+manfred to close with comment/explanation
+
+we will collapse into 1 port with airlift refactor
+ and release 10 afterwards
+
+explaination of paths and extrawhitelist path
+
+decided to use a common path in Trino Gateway TGW that separates paths from Trino ones
+
+/tgw/ui
+/tgw/api
+inverse logic
+to be done after 10 release since thats a big change
+
+
+jaeho
+
+two issues discussed
+
+Vishal
+
+no issues with release 9
+https://github.com/trinodb/trino-gateway/pull/360
+
+review process request PR from Will - https://github.com/trinodb/trino-gateway/pull/325
+
+Andy
+
+pending status PR needs review, probably Jaehoo
+
+/v1/info
+/v1/status
+ - chat with MD2 about active workers and query count or active query
+at TCC maybe, add to deck
+
+Star
+
+airlift, ready for review hopefully next week, merge window consideration
+
+
+
+
 * Release 10 planning
 * Slide deck for Trino Contributor Congregation
 
