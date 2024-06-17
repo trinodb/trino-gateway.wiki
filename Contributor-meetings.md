@@ -8,11 +8,27 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
+# Trino Gateway dev sync, 26 Jun 2024
+
+6am PST
+
+**Topics, notes, action items, decisions** 
+
+* Status towards of version 10
+* Recap from Trino Fest and Trino Contributor Congregation
+
 # Trino Gateway dev sync, 12 Jun 2024
 
 6am PST
 
-* Review and discussion of slide deck for TCC
+**Attendees**
+
+[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), [vishalya](https://github.com/vishalya), [dprophet](https://github.com/dprophet), [oneonestar](https://github.com/oneonestar), [rdsarvar](https://github.com/rdsarvar) [avinashdesireddy](https://github.com/avinashdesireddy)
+
+**Topics, notes, action items, decisions** 
+
+* Review and discussion of the [slide deck for TCC](https://trinodb.github.io/trino-gateway/assets/misc/trino-gateway-status-at-tcc-202406.pdf) - all finalized and ready
+* Updated slides a bit more around questions and future plans
 
 # Trino Gateway dev sync, 29 May 2024
 
