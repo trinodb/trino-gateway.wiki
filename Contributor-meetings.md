@@ -14,7 +14,7 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Topics, notes, action items, decisions** 
 
-* Status towards of version 10
+* Status of version 10 release (or plans)
 * Recap from Trino Fest and Trino Contributor Congregation
 
 # Trino Gateway dev sync, 12 Jun 2024
