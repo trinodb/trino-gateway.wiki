@@ -8,18 +8,47 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
-# Trino Gateway dev sync, 26 Jun 2024
+# Trino Gateway dev sync, 10 Jul Jun 2024
 
 6am PST
 
 **Topics, notes, action items, decisions** 
 
-* Status of version 10 release (or plans)
-* Recap from Trino Fest and Trino Contributor Congregation
+# Trino Gateway dev sync, 26 Jun 2024
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), [vishalya](https://github.com/vishalya), [oneonestar](https://github.com/oneonestar), [choiwaiyiu (Ben)](https://github.com/choiwaiyiu), [xkrogen](https://github.com/xkrogen)
+
+**Topics, notes, action items, decisions** 
+
+* oneonestar introduces choiwaiyiu as future contributor and collaborator
+* mosabua and others - Recap from Trino Fest and Trino Contributor Congregation
+* vishalya - we need docs about properties that are supported in the new airlift setup, mosabua to follow up over time 
+* Talked about info about cluster health end point, auth is required, we need to implememnt new endpoint in Trino, potentially specific user,
+* Trino UI endpoints considered unstable
+* SQL parser integration in testing at Bloomberg (https://github.com/trinodb/trino-gateway/pull/325), looking good, we will merge PR after airlift completion
+* Main uses cases at Bloomberg are federation and smart load balancing
+* Discussion around parsing for smart load balancing vs explain plan running on Trino cluster, we will probably do both over time
+* xkrogen had research project around predicting load based on SQL text only, also needs explain data, with model about past query history, will work on this again in the future
+* scriptable routing rules in the works by star
+* oneonestar shows his proposal on how to set up route modules sequence
+* Chaho12 is currently building a new module, working with Vishal on how to implement, he will demo/document 
+* Discussion around reuse trino libraries like auth as dependencies
+* Easier to use coordinator as service than pulling out dependencies
+* **Trino is not a library** is a common quote
+* xkrogen is potentially going to work on auth refacotr for trino and trino gateway to consolidate
+* Talk about client protocol and compatibility with different Trino version, including Project swift
+* will emerge over time but we plan on wider compatibility across Trino versions
+* andythsu asked how to use `log.annotation-file` in Trino Gateway - later answered on slack
+* Plan for version 10 release
+   * Get https://github.com/trinodb/trino-gateway/pull/382 merged
+   * Get https://github.com/trinodb/trino-gateway/pull/325 merged
+   * Merge other PRs as needed
+   * Update docs 
+   * Release hopefully before next sync
 
 # Trino Gateway dev sync, 12 Jun 2024
-
-6am PST
 
 **Attendees**
 
