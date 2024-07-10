@@ -8,11 +8,24 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
-# Trino Gateway dev sync, 10 Jul Jun 2024
+# Trino Gateway dev sync, 10 Jul 2024
 
-6am PST
+**Attendees**
+
+[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), [vishalya](https://github.com/vishalya), [willmostly](https://github.com/willmostly)
 
 **Topics, notes, action items, decisions** 
+
+- oneonestar new subproject maintainer
+- airlift migration done
+- new web interface context at /trino-gateway/ui
+- Aim to release 10 soon
+- mosabua will work on release notes
+- helm chart PR needs to be merged before (https://github.com/trinodb/trino-gateway/pull/399)
+- @willmostly aims to get process request PR merged before 10 https://github.com/trinodb/trino-gateway/pull/325
+- @willmostly making slow progress on #326, does not have to hit before 10
+- @vishalya asking for review and merge of #406, review done now by @mosabua
+- @Chaho12 would like to get #398 merged before 10, longer discussion around approach ended up with decision to refactor and discuss more on slack
 
 # Trino Gateway dev sync, 26 Jun 2024
 
