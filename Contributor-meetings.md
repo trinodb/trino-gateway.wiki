@@ -15,6 +15,7 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 **Topics, notes, action items, decisions** 
 
 - Release 10 status
+- Resource group / quota management across subclusters ([xkrogen](https://github.com/xkrogen))
 
 # Trino Gateway dev sync, 10 Jul 2024
 
