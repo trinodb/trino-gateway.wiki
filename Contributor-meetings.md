@@ -8,11 +8,15 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
+# Trino Gateway dev sync, 7 Aug 2024
+
+mosabua unavailable, team will organize separately or skip
+
 # Trino Gateway dev sync, 24 Jul 2024
 
 **Attendees**
 
-[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), [vishalya](https://github.com/vishalya), [willmostly](https://github.com/willmostly), [oneonestar](https://github.com/oneonestar), [xkrogen](https://github.com/xkrogen), [wendigo](https://github.com/wendigo), [dprophet](https://github.com/dprophet),
+[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), [vishalya](https://github.com/vishalya), [willmostly](https://github.com/willmostly), [oneonestar](https://github.com/oneonestar), [xkrogen](https://github.com/xkrogen), [wendigo](https://github.com/wendigo), [dprophet](https://github.com/dprophet)
 
 **Topics, notes, action items, decisions** 
 
@@ -55,45 +59,15 @@ Cross-cluster resource and quota management:
 - Discussed how the need for these features also brings us to the next step of actively scaling clusters or adding more clusters under control from Trino Gateway
 - Approach is implemented and proven as workable in stackable trino-lb and their operator
 - mosabua mentioned that collab on Trino operator has yet to be started, mosabua is working towards that
-- Query 
+- All agreed that this is a valid use case and requirement and we desire to drive the project to support this
 
 Other items:
 
 - we will need to figure out how to get contributors or maintainers who can help with the javascript UI
 - x-forwarded-prefix should allow same domain name for multiple clusters, filed as #419
 - star requests that everyone adds use cases into the routing framework design issue #409
-
-
-- Resource group / quota management across subclusters ([xkrogen](https://github.com/xkrogen))
-
-
-
-
-
-
-Vishal - looks like a valid idea and requirement,
-practically difficult, query history can help, 
-
-
-
-manfred to follow up on API for cluster health with hardcoded auth for gateway or so
-will and wendigo to look and then work with dain, mgt read user, make issue in trino
-
-
-health check status storage and such has to be cleaned up and go into the database
-so that it is one consistent value set
-
-same necessary for resource groups
-
-
-
-
-
-
-
-
-
-
+- central consistent storage of health check info should be moved forward, also necessary for resource groups and other efforts, call for more input and work on #222
+- Trino API for cluster health, work needs to be kicked off, mosabua to file issue
 
 # Trino Gateway dev sync, 10 Jul 2024
 
