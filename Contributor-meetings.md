@@ -12,10 +12,88 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Attendees**
 
+[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), [vishalya](https://github.com/vishalya), [willmostly](https://github.com/willmostly), [oneonestar](https://github.com/oneonestar), [xkrogen](https://github.com/xkrogen), [wendigo](https://github.com/wendigo), [dprophet](https://github.com/dprophet),
+
 **Topics, notes, action items, decisions** 
 
-- Release 10 status
+Release 10 status:
+
+- merged release blockers
+- release notes ready
+- hopefully today or very soon, mosabua to organize with Martin
+- doc change needed for process forwarded header, done via #418
+
+Query rewriting discussion:
+
+- Discussed need and use cases for query rewriting, brought by dprophet
+- Question if this should be done in Trino Gateway or Trino, or a mixed approach of both
+- All companies involved have need for this, and specific examples were shared
+- willmostly shared his experience on how query rewriting can be very brittle and complex
+- Xkrogen and others shared that metadata is crucial 
+- Also related to better plugin framework for gateway that allows service calls as part of routing
+- service calls could go to separate service but also a Trino cluster, also for example a small cluster for metadata and explain plan generation only 
+- trino-lb already calls out to service so we know it works
+- InQuery fork of Trino Gateway also used this approach successfully
+- Group agreed that we want to move forward with adding support for query rewriting as well as custom plugins for such purposes, it is understood that this might require compromises and only work for specific implementation for each company for their use case.
+- Group agreed we dont know what is going to work, we will make Trino Gateway pluggable so that different approaches can tried
+- Group will collaborate on framework based on design from star
+- Different groups will test offloading to other trino server, other rest service for metadata, and others
+- Group agreed that over time Trino Gateway might take some workload and concerns from Trino coordinator, overlap and split is to be determined, depends on outcome and practical experience with different approaches
+- Group agreed to collaborate on all that
+
+Cross-cluster resource and quota management:
+
+- Brought up as topic by xkrogen
+- Desire to do load based routing to cluster
+- Hence also need resource and quota management across cluster
+- Need higher abstraction in Trino Gateway
+- Group agreed with this need
+- mosabua expressed how the current resource groups setup is just lifted from Trino and always felt architecturally wrong and weird since it forces same setup across clusters and at the same time has no knowledge of clusters and Trino Gateway
+- aim is to be able to enforce resource groups and quota management in a global way
+- current approach is leaky and allows resource overuse since multiple clusters are involved and enforcement is separate
+- Agreed that this triggers the need for query queueing in Trino Gateway
+- Discussed how the need for these features also brings us to the next step of actively scaling clusters or adding more clusters under control from Trino Gateway
+- Approach is implemented and proven as workable in stackable trino-lb and their operator
+- mosabua mentioned that collab on Trino operator has yet to be started, mosabua is working towards that
+- Query 
+
+Other items:
+
+- we will need to figure out how to get contributors or maintainers who can help with the javascript UI
+- x-forwarded-prefix should allow same domain name for multiple clusters, filed as #419
+- star requests that everyone adds use cases into the routing framework design issue #409
+
+
 - Resource group / quota management across subclusters ([xkrogen](https://github.com/xkrogen))
+
+
+
+
+
+
+Vishal - looks like a valid idea and requirement,
+practically difficult, query history can help, 
+
+
+
+manfred to follow up on API for cluster health with hardcoded auth for gateway or so
+will and wendigo to look and then work with dain, mgt read user, make issue in trino
+
+
+health check status storage and such has to be cleaned up and go into the database
+so that it is one consistent value set
+
+same necessary for resource groups
+
+
+
+
+
+
+
+
+
+
 
 # Trino Gateway dev sync, 10 Jul 2024
 
