@@ -67,7 +67,7 @@ Other items:
 - x-forwarded-prefix should allow same domain name for multiple clusters, filed as #419
 - star requests that everyone adds use cases into the routing framework design issue #409
 - central consistent storage of health check info should be moved forward, also necessary for resource groups and other efforts, call for more input and work on #222
-- Trino API for cluster health, work needs to be kicked off, mosabua to file issue
+- Trino API for cluster health, work needs to be kicked off, mosabua to file issue -> https://github.com/trinodb/trino/issues/22802
 
 # Trino Gateway dev sync, 10 Jul 2024
 
