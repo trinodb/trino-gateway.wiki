@@ -8,9 +8,56 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
+# Trino Gateway dev sync, 21 Aug 2024
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), [vishalya](https://github.com/vishalya), [willmostly](https://github.com/willmostly), [oneonestar](https://github.com/oneonestar)
+
+**Topics, notes, action items, decisions** 
+
+* Helm chart versioning (https://github.com/trinodb/trino-gateway/pull/438
+  * discussed and approved
+  * mosabua to send release process doc PR
+* https://github.com/trinodb/trino-gateway/pull/417
+  * mosabua to review
+* https://github.com/trinodb/trino-gateway/pull/431
+  * probably to merge, 
+* https://github.com/trinodb/trino-gateway/pull/424
+  * needs a review, specifically from andythsu but also others, vishalya will follow up
+* https://github.com/trinodb/trino-gateway/pull/326
+  * we should get in, mosabua and others to review
+* https://github.com/trinodb/trino-gateway/pull/425
+  * just a simple test PR, mosabua and others to review
+* vishalya is looking into Trino cluster scale up and down from Trino Gateway
+  * via interface that can then have an implmentation that uses a k8s operator
+  * mosabua still needs to organize k8s operator sync in larger trino community
+  * more complex operations like new clusters and such will be more complicated
+  * we will discuss use cases and more
+* https://github.com/trinodb/trino-gateway/pull/423
+  * from Chaho12
+  * waiting for other PR to merge from willmostly, and then review
+* Release process
+  * mosabua will look at automation from wendigo in airlift and maybe adapt
+* Java 22
+  * oneonestar would like to upgrade
+  * no objections from team
+  * mosabua - we should add PR to test with 21 and 22 first, same as in trino
+  * 22 would unblock update of Trino dependencies
+* Routing based on domain name
+  * oneonestar has use case of routing based on domain name used for cluster groups, 
+  * all behind one Trino Gateway
+  * issues with OAUTH and Trino web interface
+  * would be a welcome additional feature
+  * team provided some help, oneonestar will test and check
+* Javascript and UI work
+  * mosabua mentioned looking for JS devs at Starburst and elsewhere
+  * for Trino Gateway, Trino Preview Web UI and js client
+  * mosabua will loop in prakhar for next syncs
+
 # Trino Gateway dev sync, 7 Aug 2024
 
-mosabua unavailable, team will organize separately or skip
+mosabua unavailable, team skipped sync
 
 # Trino Gateway dev sync, 24 Jul 2024
 
