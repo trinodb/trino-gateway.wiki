@@ -18,11 +18,11 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 * Helm chart versioning (https://github.com/trinodb/trino-gateway/pull/438
   * discussed and approved
-  * mosabua to send release process doc PR
+  * mosabua to send release process doc PR - done with https://github.com/trinodb/trino-gateway/pull/442
 * https://github.com/trinodb/trino-gateway/pull/417
   * mosabua to review
 * https://github.com/trinodb/trino-gateway/pull/431
-  * probably to merge, 
+  * probably to merge
 * https://github.com/trinodb/trino-gateway/pull/424
   * needs a review, specifically from andythsu but also others, vishalya will follow up
 * https://github.com/trinodb/trino-gateway/pull/326
@@ -42,7 +42,7 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Java 22
   * oneonestar would like to upgrade
   * no objections from team
-  * mosabua - we should add PR to test with 21 and 22 first, same as in trino
+  * mosabua - we should add PR to test with 21 and 22 first, same as in trino, mosabua submitted https://github.com/trinodb/trino-gateway/pull/443
   * 22 would unblock update of Trino dependencies
 * Routing based on domain name
   * oneonestar has use case of routing based on domain name used for cluster groups, 
