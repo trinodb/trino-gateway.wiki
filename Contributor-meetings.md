@@ -12,6 +12,20 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Attendees**
 
+[mosabua](https://github.com/mosabua),
+
+**Topics, notes, action items, decisions** 
+
+* Release note suggestions
+* Squash and merge process
+* Docs testing locally
+* Releasing Trino Gateway 11
+
+
+# Trino Gateway dev sync, 21 Aug 2024
+
+**Attendees**
+
 [mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), [vishalya](https://github.com/vishalya), [willmostly](https://github.com/willmostly), [oneonestar](https://github.com/oneonestar)
 
 **Topics, notes, action items, decisions** 
