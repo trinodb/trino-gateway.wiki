@@ -12,15 +12,47 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Attendees**
 
-[mosabua](https://github.com/mosabua),
+[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), [vishalya](https://github.com/vishalya), [oneonestar](https://github.com/oneonestar)
 
 **Topics, notes, action items, decisions** 
 
+* zoom background
+  * mosabua to add to presentations repo
 * Release note suggestions
+  * mosabua explains and shows
+  * see also https://github.com/trinodb/trino.io/pull/702
 * Squash and merge process
+  * mosabua explains and shows how to han
 * Docs testing locally
+  * mosabua shows docs
+  * oneonestar mentions docker command in PR
+  * mosabua to add to docs, see https://github.com/trinodb/trino-gateway/pull/462
 * Releasing Trino Gateway 11
-
+* mosabua requests reviews on https://github.com/trinodb/trino-gateway/pull/326 to merge for 11
+* chaho12 requesting review https://github.com/trinodb/trino-gateway/pull/423, ideally getting into 11
+* HTTP/2 discussion
+  * raised by oneonestar
+  * mosabua to clarify status more
+  * currently HTTP/2 only relevant for Trino internal communication
+  * not yet for client connections, therefore also not yet for Trino Gateway
+* Secrets
+  * oneonestar raises issue that secrets from env variables are not support for Trino Gateway config
+  * various approaches and issues are discussed
+  * oneonestar might look at implementing simple search and replace in config file after loading and before parsing
+  * vishalya interested to be reviewer
+  * vishal using ansible, env variables would work for him as well
+* Stability with database failures
+  * or connection problems
+  * currently database down = Trino Gateway down
+  * not good, hard dependency on database being up and running and reachable
+  * oneonestar has workaround - copies state to memory and maintains in regular interval, going to send PR, vishalya interested to review    
+* Monitoring
+  * vishalya raised question about monitoring, as result from db discussion
+  * oneonestar mentions we added OpenMetrics
+  * oneonestar planning to use Prometheus
+  * chaho12 using https://victoriametrics.com/ for better scalability
+  * oneonestar uses compression with Prometheus
+  * mosabua - we will probably also implement opentelemetry over time, with usage of jaeger or datadog, but lots of data
 
 # Trino Gateway dev sync, 21 Aug 2024
 
