@@ -27,7 +27,7 @@ tbd
 **Topics, notes, action items, decisions** 
 
 * zoom background
-  * mosabua to add to presentations repo
+  * mosabua to add to presentations repo, https://github.com/trinodb/presentations/pull/27
 * Release note suggestions
   * mosabua explains and shows
   * see also https://github.com/trinodb/trino.io/pull/702
