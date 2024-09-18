@@ -8,15 +8,38 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
+# Trino Gateway dev sync, 2 Oct 2024
+
+**Attendees**
+
+**Topics, notes, action items, decisions** 
+
 # Trino Gateway dev sync, 18 Sep 2024
 
 **Attendees**
 
-tbd
+[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), [vishalya](https://github.com/vishalya), [willmostly](https://github.com/willmostly)
 
 **Topics, notes, action items, decisions** 
 
-* tbd
+* Trino Gateway 11 shipped, so far no issues
+* monitoring via JMX, https://github.com/trinodb/trino-gateway/pull/472
+  * should be fine, but not ideal, beans are not guaranteed to be stable across Trino releases
+  * JMX not really faster as protocol
+  * willmostly and mosabua to chase down health check API in trino and JMX PR from Isa
+  * also help with resource groups
+* Projects for intern via vishalya
+  * backend state db improvements
+  * willmostly also looking to put rules into DB, also to help with UI PR https://github.com/trinodb/trino-gateway/pull/433
+  * also could help on docs and UI
+* Chat about sticky routing xforwarded header and routing based on FQDN/URL
+* Discussion about resource groups
+  * use same db for all trino cluters
+  * need to test and maybe fix and improve
+  * probably not remove code unless its badly broken and nobody wants it, need to also check with @xkrogen
+* Helm chart
+  * mosabua to look at improved publishing and docs
+* External routing server - ideally get an example impl from Chaho12, also would be good for testing
 
 # Trino Gateway dev sync, 4 Sep 2024
 
