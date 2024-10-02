@@ -8,11 +8,52 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
-# Trino Gateway dev sync, 2 Oct 2024
+# Trino Gateway dev sync, 16 Oct 2024
 
 **Attendees**
 
 **Topics, notes, action items, decisions** 
+
+# Trino Gateway dev sync, 2 Oct 2024
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), [willmostly](https://github.com/willmostly), [oneonestar](https://github.com/oneonestar), [xkrogen](https://github.com/xkrogen), 
+
+**Topics, notes, action items, decisions** 
+
+* mosabua
+   * working on release notes and PR reviews to get version 12 out soon
+   * mysql PR currently stale
+   * docker docs still tbd
+   * Maybe update runner class soon
+   * Presentation at OpenSourceDataSummit with will mostly about Trino Gateway
+   * Slide deck on the website, recording to come
+* willmostly
+   * https://github.com/trinodb/trino-gateway/pull/425
+   * kill query PR getting close, final changes
+   * to be included in 12 
+* andythsu
+   * https://github.com/trinodb/trino-gateway/pull/360
+   * pending state PR in final stage
+   * needs rebase but then probably ready to go
+   * to be included in 12 
+* oneonestar
+   * PR template update from Trino
+   * checkboxes create tasklist- mosabua to revert in Trino
+   * PRs from Ben ( @choiwaiyiu) 
+   * JMX for cluster stats https://github.com/trinodb/trino-gateway/pull/502
+   * Cache for backend db https://github.com/trinodb/trino-gateway/pull/501
+   * Both would be good for 12
+* Chaho12
+   * https://github.com/trinodb/trino-gateway/pull/497/files
+   * agreed on renaming variables in meeting, to be updated and then ready
+* xkrogen
+   * Switch from Presto Gateway fork coming soon
+   * They will contribute missing features and other improvements to Trino Gateway
+   * Will work on features related to health check and monitoring, failure rates
+   * Potentially have issue for design discussion by next meeting
+   * Has to figure out how to use non-LTS Java
 
 # Trino Gateway dev sync, 18 Sep 2024
 
