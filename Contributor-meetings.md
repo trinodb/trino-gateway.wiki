@@ -14,6 +14,8 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Topics, notes, action items, decisions** 
 
+* Approaches for managing and publishing the Helm chart
+
 # Trino Gateway dev sync, 2 Oct 2024
 
 **Attendees**
