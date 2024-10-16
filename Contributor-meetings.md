@@ -8,13 +8,51 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
-# Trino Gateway dev sync, 16 Oct 2024 { id="11" }
+# Trino Gateway dev sync, 16 Oct 2024
 
 **Attendees**
 
+[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), [vishalya](https://github.com/vishalya), [willmostly](https://github.com/willmostly), [oneonestar](https://github.com/oneonestar), [nineinchnick](https://github.com/nineinchnick), [rdsarvar](https://github.com/rdsarvar), [dprophet](https://github.com/dprophet), [dancodeluppi](https://github.com/dancodeluppi)
+
 **Topics, notes, action items, decisions** 
 
-* Approaches for managing and publishing the Helm chart
+* Discuss approaches for managing and publishing the Helm chart
+  * nineinchnick will help
+  * aim to allow `helm repo add` usage instead of current requirement to check out tagged source
+  * https://github.com/trinodb/trino-gateway/issues/391
+  * decided to use gh pages of "charts" repo
+  * decided to leave code in trino-gateway repo for now since we believe that things will continue to evolve in parallel
+  * also easier for subproject maintainers
+  * Trino Gateway release flow will publish into gh pages of charts repo
+  * Trino Gateway docs will include docs and point to reference docs in chart repo
+* Trino Gateway 12
+  * mosabua looking for review on https://github.com/trinodb/trino-gateway/pull/525
+  * mosabua looking for review on https://github.com/trinodb/trino-gateway/pull/518
+  * willmostly looking for review on https://github.com/trinodb/trino-gateway/pull/505, done by mosabua now
+  * mosabua looking for release notes review https://github.com/trinodb/trino-gateway/pull/473
+  * willmostly close to merge with https://github.com/trinodb/trino-gateway/pull/425 
+* Secrets, Helm and more
+  * rdsarvar and others discussed
+  * originally no init container in helm charts to keep it simpler
+  * might want to add after all
+  * support secrets from env variable, injected by secrets manager
+  * we will continue to work towards both
+  * Trino and airlift are getting improved secrets mgt, Trino Gateway will follow
+  * https://github.com/trinodb/trino/pull/22633
+  * https://github.com/airlift/airlift/pull/1217
+  * env vars and keystores
+* SQL transactions support
+  * brought up by willmostly
+  * created https://github.com/trinodb/trino-gateway/issues/526
+* Trino Gateway expose to public internet?
+  * dprophet
+  * nobody in the meeting does that currently
+  * seems risky, discussed potential exploit approaches
+  * https://github.com/j-easy/easy-rules is unmaintained
+  * has remote code execution CVE
+  * https://nvd.nist.gov/vuln/detail/CVE-2023-50571
+  * oneonestar has removed easyrules on his fork
+  * created follow up issue https://github.com/trinodb/trino-gateway/issues/527
 
 # Trino Gateway dev sync, 2 Oct 2024
 
@@ -295,7 +333,7 @@ Other items:
 
 **Attendees**
 
-[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), [vishalya](https://github.com/vishalya), [dprophet](https://github.com/dprophet), [oneonestar](https://github.com/oneonestar), [rdsarvar](https://github.com/rdsarvar) [avinashdesireddy](https://github.com/avinashdesireddy)
+[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), [vishalya](https://github.com/vishalya), [dprophet](https://github.com/dprophet), [oneonestar](https://github.com/oneonestar), [rdsarvar](https://github.com/rdsarvar), [avinashdesireddy](https://github.com/avinashdesireddy)
 
 **Topics, notes, action items, decisions** 
 
