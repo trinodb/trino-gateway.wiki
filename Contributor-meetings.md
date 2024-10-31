@@ -8,15 +8,34 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
+# Trino Gateway dev sync, 13 Nov 2024
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua)
+
+**Topics, notes, action items, decisions** 
+
 # Trino Gateway dev sync, 30 Oct 2024
 
 **Attendees**
 
-[mosabua](https://github.com/mosabua), 
+[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), [vishalya](https://github.com/vishalya), [willmostly](https://github.com/willmostly), [oneonestar](https://github.com/oneonestar)
 
 **Topics, notes, action items, decisions** 
 
-* Trino Gateway 12 news
+* andythsu - waiting for 12 release, done a bunch of testing and deployment, all good
+* willmostly - kill query PR approved and merged, ready for 12
+* mosabua
+  * get 464 PR merged before 12, after 464 release
+  * trino summit talk submitted - to organize slide deck and so on
+* vishalya and others 
+  * easy-rules not maintained - wrapper around mvel, no plan yet, routing module with hardcoded custom rules maybe?, we all chat about routing rules and different implementation, will - also need to maintain ease of use, potentially plug in some scripting language
+* oneonestar - [coordinatorid PR](https://github.com/trinodb/trino/pull/23910), talking with martint and wendigo, also looking towards transaction support, 
+* over time we will need to look at issuing query id placeholder from the Trino Gateway and translate towards actual trino query id, so that we can have a queue and provision clusters behind Trino Gateway... 
+* vishalya - using ansible for trino gateway and trino, tied together
+* jaehoo - with clause PR, almost finished, ideally go in with 12, 
+* cli and extra headers, https://github.com/trinodb/trino/pull/15826, mosabua to follow up
 
 # Trino Gateway dev sync, 16 Oct 2024
 
