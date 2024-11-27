@@ -23,7 +23,7 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Attendees**
 
-[mosabua](https://github.com/mosabua)
+[willmostly](https://github.com/willmostly)
 
 **Topics, notes, action items, decisions** 
 
