@@ -12,20 +12,24 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Attendees**
 
-[mosabua](https://github.com/mosabua)
+[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), [willmostly](https://github.com/willmostly), [oneonestar](https://github.com/oneonestar), [alaturqua](https://github.com/alaturqua)
 
 **Topics, notes, action items, decisions**
 
 * Trino Gateway 12 is out, plan for 13
 * Presentation at Trino Summit
+* Chart changes - remove chart in main repo, update docs, change release notes and link to charts, further changes
+* JMX PR close to ready
 
 # Trino Gateway dev sync, 13 Nov 2024
 
 **Attendees**
 
-[willmostly](https://github.com/willmostly)
+[willmostly](https://github.com/willmostly) and others.
 
 **Topics, notes, action items, decisions** 
+
+none available.
 
 # Trino Gateway dev sync, 30 Oct 2024
 
