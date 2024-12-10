@@ -12,9 +12,23 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Attendees**
 
+[nineinchnick](https://github.com/nineinchnick), [mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [[willmostly](https://github.com/willmostly), [vishalya](https://github.com/vishalya)
+
 **Topics, notes, action items, decisions**
 
-* Final review of slide deck for Trino Summit (unless we record earlier)
+* Trino Gateway 13 release is out
+  * No additional issues so far
+  * Helm chart improvement yet to be done and merged, will be 1.13.1
+  * Create separate page and explain versioning and such - mosabua
+* Database init
+  * mentioned by willmostly
+  * we agreed to adopt flyway or something to automatically init the db
+  * to be done as part of app, not init container or chart, so it works with any deployment
+  * need upgrade test
+  * needs docs about required permissions (write and ddl)
+* Final review and editing of slide deck for Trino Summit
+  * Editing completed
+  * We decided to record live during the event
 
 # Trino Gateway dev sync, 27 Nov 2024
 
