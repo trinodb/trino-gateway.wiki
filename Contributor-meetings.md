@@ -12,7 +12,7 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Attendees**
 
-[nineinchnick](https://github.com/nineinchnick), [mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [[willmostly](https://github.com/willmostly), [vishalya](https://github.com/vishalya)
+[nineinchnick](https://github.com/nineinchnick), [mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [willmostly](https://github.com/willmostly), [vishalya](https://github.com/vishalya), Anna Schibli
 
 **Topics, notes, action items, decisions**
 
