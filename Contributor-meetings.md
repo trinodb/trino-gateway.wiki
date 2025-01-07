@@ -16,6 +16,10 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Topics, notes, action items, decisions**
 
+* Presentation from Trino Summit
+* PR and issue backlog
+* Working towards 14
+
 # Trino Gateway dev sync, 10 Dec 2024
 
 **Attendees**
