@@ -16,7 +16,7 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Topics, notes, action items, decisions**
 
-* mosabua - Standardizing on a better config file name name than gateway-ha-config.yml - for example config.yml only, or trino-gateway-config.yml
+* mosabua - Standardizing on a better config file name name than gateway-ha-config.yml - for example config.yml only, or trino-gateway-config.yml - https://github.com/trinodb/trino-gateway/pull/586
 
 # Trino Gateway dev sync, 8 Jan 2025
 
