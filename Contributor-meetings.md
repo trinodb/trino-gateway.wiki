@@ -12,13 +12,43 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Attendees**
 
-[mosabua](https://github.com/mosabua)
+[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [willmostly](https://github.com/willmostly), [vishalya](https://github.com/vishalya), [andythsu](https://github.com/andythsu), [oneonestar](https://github.com/oneonestar), [andythsu](https://github.com/andythsu)
 
 **Topics, notes, action items, decisions**
 
-* Presentation from Trino Summit
-* PR and issue backlog
-* Working towards 14
+* mosabua
+  * Presentation from Trino Summit is live, with slides and video, 200 views so far
+  * https://trinodb.github.io/trino-gateway/resources/#opening-up-the-trino-gateway
+  * https://trinodb.github.io/trino-gateway/users/
+  * UX issues found - filed https://github.com/trinodb/trino-gateway/issues/585
+  * PR and issue backlog work 
+  * Working towards 14 after round of reviews and merges
+* Chat about Netflix presentation
+  * Scale and such
+  * Aiming to look at Trino Gateway
+  * vishalya and mosabua to invite speaker to join dev sync to chat
+* Chaho12
+  * external routing needs a timeout option
+  * had a hard time debugging issue where another service used in the external routing server had timing issues
+  * Created https://github.com/trinodb/trino-gateway/pull/580
+  * request to make client timeouts consistent - mosabua to initiate and coordinate
+* willmostly
+  * easyrules removal PR is ready again, looking for final review
+  * also working on JMX and router rules UI PRs
+  * We need to add some more monitoring/metrics, for example response time overall, discussion with others
+* vishal
+  * looking at more capabilities to validate headers some more, protecting endpoints
+  * still in design, in Trino Gateway or not?, 
+  * team requested more details in an issue 
+* andythsu
+  * how to instrument jetty for more metrics
+  * willmostly and mosabua - lots already done in airlift, ask wendigo for more info if needed
+  * some info in https://github.com/trinodb/trino/pull/21089 should also apply in gateway
+* oneonestar
+  * Had some issues with k8s and the fact that we have no healthcheck endpoint 
+  * team agreed we need one or two
+  * should replace using the UI as healtcheck as currently done in chart
+  * oneonestar to send PR
 
 # Trino Gateway dev sync, 10 Dec 2024
 
