@@ -12,17 +12,39 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Attendees**
 
-[mosabua](https://github.com/mosabua)
+[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [willmostly](https://github.com/willmostly), [vishalya](https://github.com/vishalya), [andythsu](https://github.com/andythsu), [oneonestar](https://github.com/oneonestar), [wendigo](https://github.com/wendigo), Simian You (Doordash)
 
 **Topics, notes, action items, decisions**
 
-* mosabua - Standardizing on a better config file name name than gateway-ha-config.yml - for example config.yml only, or trino-gateway-config.yml - https://github.com/trinodb/trino-gateway/pull/586
+* mosabua
+  * Standardizing on a better config file name name than gateway-ha-config.yml
+  * for example config.yml only, or trino-gateway-config.yml
+  * https://github.com/trinodb/trino-gateway/pull/586
+  * Discussed and agreed on `config.yaml`
+  * 
+
+
+wendigo - proposal to also add launcher - not currently possible due to required config files, we will maybe do later
+
+vishal - https://github.com/trinodb/trino-gateway/issues/591, 
+HTTP filter, already possible as part of airlift, jakarta filters
+
+will - some db changes are on his horizon, storing rules in the db - new table, 
+some configs to become specific per Trino cluster, such as the xforwarded header,
+testing for downgrading, 
+
+star - health check API and PR to load all modules by default
+
+andy - testing of routing rules in CI or in running application, upgrade broke some routing
+
+simian - will ask for approval for Doordash to be added to users page
+
 
 # Trino Gateway dev sync, 8 Jan 2025
 
 **Attendees**
 
-[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [willmostly](https://github.com/willmostly), [vishalya](https://github.com/vishalya), [andythsu](https://github.com/andythsu), [oneonestar](https://github.com/oneonestar), [andythsu](https://github.com/andythsu)
+[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12), [willmostly](https://github.com/willmostly), [vishalya](https://github.com/vishalya), [andythsu](https://github.com/andythsu), [oneonestar](https://github.com/oneonestar)
 
 **Topics, notes, action items, decisions**
 
