@@ -8,6 +8,31 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
+# Trino Gateway dev sync 19th Feb 2025
+
+# Trino Gateway dev sync, 5th Feb 2025
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua), [willmostly](https://github.com/willmostly), [vishalya](https://github.com/vishalya), [andythsu](https://github.com/andythsu), [oneonestar](https://github.com/oneonestar), [alaturqua](https://github.com/alaturqua)
+
+**Topics, notes, action items, decisions**
+
+* 14 release
+  * jmx and openmetrics should be merged
+  * UI PR close to merge
+  * Mosabua to review and merge https://github.com/trinodb/trino-gateway/pull/595  (done)
+* Discussed Oracle db / container issue
+  * Decided to merge PR that disables for local build on ARM
+  * Need to research for potential alternative containers, problem currently is license, version, and authentication need
+* Discussed release cadence
+  * Agreed to switch to timed release rather than discussion and features
+  * Will move to monthly after 14 shipped
+* https://github.com/trinodb/trino-gateway/pull/607
+  * Vishal and Will to review and help Andy
+* Discussed database changes
+  * Agreed to create new database revision with each change rather than with each Trino Gateway release
+
 # Trino Gateway dev sync, 22 Jan 2025
 
 **Attendees**
