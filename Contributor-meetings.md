@@ -10,6 +10,17 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 # Trino Gateway dev sync 19th Feb 2025
 
+**Attendees**
+
+[mosabua](https://github.com/mosabua), 
+
+**Topics, notes, action items, decisions**
+
+* Trino Gateway 14 release recap and first usage feedback
+* New release cadence - every 4 week, add to calendar?
+* Caching
+
+
 # Trino Gateway dev sync, 5th Feb 2025
 
 **Attendees**
