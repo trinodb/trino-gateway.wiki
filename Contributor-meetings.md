@@ -8,18 +8,48 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
+# Trino Gateway dev sync 5th Mar 2025
+
+**Attendees**
+
+**Topics, notes, action items, decisions**
+
 # Trino Gateway dev sync 19th Feb 2025
 
 **Attendees**
 
-[mosabua](https://github.com/mosabua), 
+[mosabua](https://github.com/mosabua), [willmostly](https://github.com/willmostly), [oneonestar](https://github.com/oneonestar), [Chaho12](https://github.com/Chaho12), [nineinchnick](https://github.com/nineinchnick), Roey Ogen
 
 **Topics, notes, action items, decisions**
 
 * Trino Gateway 14 release recap and first usage feedback
-* New release cadence - every 4 week, add to calendar?
-* Caching
-
+  *  db change script and flyway - fought each other
+  *  willmostly to check and do clean up of quickstart
+* New release cadence - every 4 week, add to calendar - no, but pin to slack channel
+* Caching - Roey 
+  * https://github.com/trinodb/trino-gateway/issues/606
+  * including blocking queries for people to just hit refresh on a dashboard or so
+  * deally we want to keep Trino Gateway simple so cache would have to be per user
+  * potentially use redis/valkey
+  * Discussed security implications and other complexities, Roey will try to try things up more
+  * Group agrees that this is a a worthwhile feature to look at adding, must be optional and configurable
+* Query filtering
+  * Roey is migrating from impala to trino
+  * wants to prevent simple queries without join
+  * query interceptor like denodo
+  * willmostly - scenario comes up regularly, had hack in past, blackhole routing group approach
+  * should have custom response with useful message for user
+  * Chaho12 - could not customize error message, potentially need to update Trino client as part of the protocol
+  * potentially also have an exploration
+  * willmostly recommends to use data in https://github.com/trinodb/trino-gateway/blob/dfcc2dd7257deb6c080901cb6fadf8faf378fbe9/gateway-ha/src/main/java/io/trino/gateway/ha/router/TrinoQueryProperties.java#L439
+  * Group agrees that this is a a worthwhile feature to look at adding, must be optional and configurable
+* willmostly
+  * using db for routing rules storage, ended being a fairly large change set
+  * separate table with name, description.... , PR incoming
+* oneonestar 
+  * docker image refactor, adjust for config file name change, 
+* toast pr review - roey will ask web dev on his team to get started for experience
+* ebyhr is no longer working on Trino Gateway
 
 # Trino Gateway dev sync, 5th Feb 2025
 
