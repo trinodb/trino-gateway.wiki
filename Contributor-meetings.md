@@ -8,11 +8,20 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
-# Trino Gateway dev sync 5th Mar 2025
+# Trino Gateway dev sync 19th Mar 2025
 
 **Attendees**
 
 **Topics, notes, action items, decisions**
+
+# Trino Gateway dev sync 5th Mar 2025
+
+meeting notes TBD
+
+**Attendees**
+
+**Topics, notes, action items, decisions**
+
 
 # Trino Gateway dev sync 19th Feb 2025
 
