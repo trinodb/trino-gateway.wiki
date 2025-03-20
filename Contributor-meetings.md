@@ -12,15 +12,52 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Attendees**
 
+[mosabua](https://github.com/mosabua), [willmostly](https://github.com/willmostly), [oneonestar](https://github.com/oneonestar), [Chaho12](https://github.com/Chaho12), [vishalya](https://github.com/vishalya), [andythsu](https://github.com/andythsu), [RoeyoOgen](https://github.com/RoeyoOgen)
+
 **Topics, notes, action items, decisions**
+
+* Trino Gateway 15 is out
+* mosabua - [status update, now at Chainguard](https://youtu.be/OA9EpeBnwrA), will continue to do Trino Gateway as feasible
+* Java 24 
+  * Coming now in March
+  * Should be part of next release provided Trino also updates and releases
+* RoeyoOgen
+  * no way to limit queries on runtime, wants to use Trino Gateway to update session properties
+  * #646
+  * Discussion resulted in agreement to proceed with this as optional feature 
+* willmostly
+  * #629
+  * resource groups, api that interacts with db resources groups, Trino Gateway is mgt UI for resource groups, 
+  * does not really use it, weird mismatch
+  * creates incompatibility with flyway upgrades from Trino and Trino Gateway
+  * problematic with different Trino versions
+  * bad design and code, not suitable for Trino Gateway
+  * group agreed to remove, leave deletion of tables as manual step for upgrade, breaking change
+* Discussion on proxyTo and externalURL
+  * needs update in the UI code, and docs for the difference
+  * proxyTo - where TGW redirects to (can be internal private IP), needed for routing where Trino Gateway is only externally accessible system
+  * externalURL - actual URL of a Trino cluster that is accessible from outside world, needed for accessing Trino UI for query stuff
+* PR about H2 security issue and upgrade
+  * decided to remove it and get tests migrated to use PostgreSql - mosabua to chime in at PR, done
 
 # Trino Gateway dev sync 5th Mar 2025
 
-meeting notes TBD
-
 **Attendees**
 
+[mosabua](https://github.com/mosabua), [willmostly](https://github.com/willmostly), [oneonestar](https://github.com/oneonestar), [Chaho12](https://github.com/Chaho12), [vishalya](https://github.com/vishalya), [andythsu](https://github.com/andythsu), [RoeyoOgen](https://github.com/RoeyoOgen), [dprophet](https://github.com/dprophet)
+
 **Topics, notes, action items, decisions**
+
+* PR to store in db, problem with array data types, ready for review, ordering 
+is explicitly required now, migration just adds table, optional feature, figure out how to migrate, 
+need to document how to take rules from yaml to db, use the new create rules API that is included
+willmostly will add, reload every minute, configurable, 
+* Release 15 planning
+* Java 24 note
+* https://github.com/trinodb/trino-gateway/pull/607
+*  PR from andy is ready for review  - discussion around cookie based router
+* #630 - for 15 
+* Discussion around Trino to Trino connector
 
 
 # Trino Gateway dev sync 19th Feb 2025
