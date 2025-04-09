@@ -8,6 +8,29 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
+# Trino Gateway dev sync 16th Apr 2025
+
+**Attendees**
+
+**Topics, notes, action items, decisions**
+
+* Date to plan for Trino Gateway 16 ?
+
+# Trino Gateway dev sync 2nd Apr 2025
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua), [oneonestar](https://github.com/oneonestar), [Chaho12](https://github.com/Chaho12), [vishalya](https://github.com/vishalya), [andythsu](https://github.com/andythsu), [RoeyoOgen](https://github.com/RoeyoOgen)
+
+**Topics, notes, action items, decisions**
+
+* mosabua - willmostly becoming mostly inactive
+* db PR from willmostly should be revived and merged, https://github.com/trinodb/trino-gateway/pull/635, mosabua might end up doing it 
+* RoeyoOgen - https://github.com/trinodb/trino-gateway/pull/654
+* andythsu and vishalya - work on https://github.com/trinodb/trino-gateway/pull/607
+* https://github.com/trinodb/trino-gateway/pull/539 - andythsu and vishalya to ping willmostly
+* discusses resource groups deprecation and think about UI move to Trino, mosabua filed https://github.com/trinodb/trino-gateway/issues/656
+
 # Trino Gateway dev sync 19th Mar 2025
 
 **Attendees**
