@@ -8,13 +8,30 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
-# Trino Gateway dev sync 16th Apr 2025
+# Trino Gateway dev sync 30th Apr 2025
 
 **Attendees**
 
 **Topics, notes, action items, decisions**
 
-* Date to plan for Trino Gateway 16 ?
+# Trino Gateway dev sync 16th Apr 2025
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua), [oneonestar](https://github.com/oneonestar), [vishalya](https://github.com/vishalya), [andythsu](https://github.com/andythsu), [RoeyoOgen](https://github.com/RoeyoOgen)
+
+**Topics, notes, action items, decisions**
+
+* Date to plan for Trino Gateway 16, skip or release as soon as possible,  decided to release as soon as possible
+* Roey
+   * https://github.com/trinodb/trino-gateway/pull/654
+   * https://github.com/trinodb/trino-gateway/pull/660
+   * He will also work on https://github.com/trinodb/trino-gateway/issues/658 next
+   * third PR coming for default fall back routing group other than "adhoc"
+* Andy - question to star - progress on exposing stats in new Trino endpoint, overload v1/info or not - to file issue in trino to discuss details
+* Tarball PR, we will chime in about motivation, if it makes sense PR also needs docs, needs docker container, need to ask what benefits are expected
+* https://github.com/trinodb/trino-gateway/pull/664 just needs review, should be easy
+* https://github.com/trinodb/trino-gateway/pull/651 - no concerns but definitely needs test
 
 # Trino Gateway dev sync 2nd Apr 2025
 
