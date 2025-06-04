@@ -8,11 +8,36 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
-# Trino Gateway dev sync 30th Apr 2025
+# Trino Gateway dev sync 2025-05-28
 
 **Attendees**
 
+
+[mosabua](https://github.com/mosabua), [oneonestar](https://github.com/oneonestar), [vishalya](https://github.com/vishalya), [andythsu](https://github.com/andythsu), [Chaho12](https://github.com/Chaho12), [RoeyoOgen](https://github.com/RoeyoOgen), Vishnu Karmasetty
+
 **Topics, notes, action items, decisions**
+
+* Plan for 16?
+* Star - dep updates - https://github.com/trinodb/trino-gateway/pull/689
+* Roey to work on https://github.com/trinodb/trino-gateway/pull/687 to get merged before release
+* Vishal - rate metering with central state stored in Redis/valkey - roadmap for larger effort
+* Star - https://github.com/trinodb/trino-gateway/issues/679 spooling protocol - read and ask wendigo, best would be if coordinator id is embedded in URL
+
+# Trino Gateway dev sync 14 May 2025
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua), [oneonestar](https://github.com/oneonestar), [vishalya](https://github.com/vishalya), [andythsu](https://github.com/andythsu), [Chaho12](https://github.com/Chaho12), Edenk
+
+**Topics, notes, action items, decisions**
+
+- next release when manfred available
+- tarball PR okay to proceed but rename folder and review
+- Edenk https://github.com/trinodb/trino-gateway/issues/658
+
+# Trino Gateway dev sync 30th Apr 2025
+
+cancelled
 
 # Trino Gateway dev sync 16th Apr 2025
 
