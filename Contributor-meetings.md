@@ -8,6 +8,21 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
+# Trino Gateway dev sync 11 June 2025
+
+**Attendees**
+
+[vishalya](https://github.com/vishalya), [Chaho12](https://github.com/Chaho12), [oneonestar](https://github.com/oneonestar), [andythsu](https://github.com/andythsu),  [RoeyoOgen](https://github.com/RoeyoOgen)
+
+**Topics, notes, action items, decisions**
+* Jaeho - discussed the unit testing best practices, try to avoid sleep calls
+* Roey - Needs the PR to be merged before release [#687, ](https://github.com/trinodb/trino-gateway/pull/687)[#700](https://github.com/trinodb/trino-gateway/pull/700)
+* Vishal - Overall idea about the rate limiting and goal is to stay as close to the resource groups as possible and general discussion on modules
+* Andy - Needs review/merge before release for the PRs [#695](https://github.com/trinodb/trino-gateway/pull/695) , [#697](https://github.com/trinodb/trino-gateway/pull/697), [#698](https://github.com/trinodb/trino-gateway/pull/698) pending merge before release
+, discussed the architectural diagram for rate limiting module. Will continue the discussion on [the issue](https://github.com/trinodb/trino-gateway/issues/692), it'd be useful if we could get query's resource consumption from jmx/other mechanisms for gateway to perform better rate limiting
+we could also implement auto-scaling in gateway
+
+
 # Trino Gateway dev sync 28 May 2025
 
 **Attendees**
