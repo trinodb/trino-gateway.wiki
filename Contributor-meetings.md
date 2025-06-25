@@ -16,6 +16,7 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 * Remaining PRs we want merged for 16
 * Commit and merge guidelines review
+* Make sure to send docs - even for development setup stuff like https://github.com/trinodb/trino-gateway/pull/698
 
 # Trino Gateway dev sync 11 June 2025
 
