@@ -19,33 +19,18 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Remaining PRs we want merged for 16
 * Commit and merge guidelines review
 * Make sure to send docs - even for development setup stuff like https://github.com/trinodb/trino-gateway/pull/698
+* Should add https://github.com/trinodb/trino-gateway/pull/660 to release, Vishal will review
+* Also  https://github.com/trinodb/trino-gateway/pull/687 - vishal , jaeho, mosabua will look, 
+* also ping Yuya for both
+* https://github.com/trinodb/trino-gateway/pull/693 - mosabua to review docs and request from others (done)
+* https://github.com/trinodb/trino-gateway/issues/708 - roey looking to fix
+* mosabua add others - sync up on status on slack early next week, ping martin
+* Vishal
+   * filtering and rate limiting - priority change so work delayed but
+   * query and user properties parsing centralized - will send PR
+   * will also work with Roey
+   * Redis use incoming for that feature as well
 
-
-
-For release - should add https://github.com/trinodb/trino-gateway/pull/660
-vishal will look
-
-https://github.com/trinodb/trino-gateway/pull/687 - vishal , jaeho, mosabua will look, 
-
-
-for both also ping yuya
-
-
-https://github.com/trinodb/trino-gateway/pull/693 - mosabua to review
-
-
-https://github.com/trinodb/trino-gateway/issues/708 - reoy looking to fix
-
- - mosabua add others - sync up on status on slack early next week, ping martin
-
-
-
- Vishal - 
- 
- filtering and rate limiting - priority change:
- query and user properties parsing centralized - will send PR
-
- redis support
 # Trino Gateway dev sync 11 June 2025
 
 **Attendees**
