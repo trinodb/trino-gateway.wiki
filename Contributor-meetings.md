@@ -8,6 +8,54 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
+# Trino Gateway dev sync 23 July 2025
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua), [vishalya](https://github.com/vishalya), 
+[Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu),  
+[RoeyoOgen](https://github.com/RoeyoOgen)
+
+**Topics, notes, action items, decisions**
+
+- mosabua - release blocked on merges and secret setup, working on it
+- Vishal - try to get in https://github.com/trinodb/trino-gateway/pull/721
+- Vishal - refactoring for JWT token, earlier parsing, hook to analyze query in http filter, 
+- andy to work on cpu and memory for query based routing
+-  jaeho - introduced weighting for query cpu and memory 
+- https://arxiv.org/abs/2504.17181
+- trino history server - https://github.com/trinodb/trino/issues/26238
+- jaehoo - sometimes 502 error is returned by Trino Gateway, when failing to
+    parsing answer from Trino, 
+    hits https://github.com/trinodb/trino-gateway/blob/main/gateway-ha/src/main/java/io/trino/gateway/proxyserver/ProxyResponseHandler.java#L43
+
+    https://github.com/trinodb/trino-gateway/blob/main/gateway-ha/src/main/java/io/trino/gateway/proxyserver/ProxyRequestHandler.java#L241-L249
+
+- seems to happen when query is cancelled or similar, but very rarely
+- https://github.com/trinodb/trino-gateway/issues/734
+
+# Trino Gateway dev sync 9 July 2025
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua), [vishalya](https://github.com/vishalya), 
+[Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu),  
+[RoeyoOgen](https://github.com/RoeyoOgen), [oneonestar](https://github.com/oneonestar)
+
+**Topics, notes, action items, decisions**
+
+- mosabua - release notes PR, airlift update to unblock release
+- roey - two PRs from last meeting 687 and 660, history server - meet with Erik
+- vishal and andy - doing other work, andy to become maintainer after some more 
+  reviews and stuff after negative feedback yuya
+- star, chimed in at 718 / 717 - server restart should not logout user
+- roey https://github.com/trinodb/trino-gateway/pull/660 - jaeho approved, a 
+  fairly simple one 
+- roey https://github.com/trinodb/trino-gateway/pull/687 - awaiting conflict
+  resolution. jaeho & vishal approved - yuya needs to resolve comments
+- jaehoe  https://github.com/trinodb/trino-gateway/pull/718
+- Vishal cleaning up https://github.com/trinodb/trino-gateway/blob/main/gateway-ha/src/main/java/io/trino/gateway/proxyserver/MultiReadHttpServletRequest.java#L39
+
 # Trino Gateway dev sync 25 June 2025
 
 **Attendees**
