@@ -22,7 +22,7 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 - RoeyoOgen - Waiting for release
 - andythsu - check on https://github.com/trinodb/trino-gateway/pull/741 PR regarding refactoring routingmanager
 - vishalya - came back from holiday, will post refactoring PR soon
-- Chaho12 - 502 Bad Gateway issue is very specific issue where cause of large headers blocked by nginx infront of Trino.
+- Chaho12 - [502 Bad Gateway issue](https://github.com/trinodb/trino-gateway/issues/734) is very specific issue where cause of large headers blocked by nginx infront of Trino.
 - oneonestar - maybe consider adding retry logic in Gateway like Trino does?
 
 # Trino Gateway dev sync 23 July 2025
