@@ -8,6 +8,31 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
+# Trino Gateway dev sync 6 Aug 2025
+
+### Attendees
+
+[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12),
+[andythsu](https://github.com/andythsu), [oneonestar](https://github.com/oneonestar),
+[vishalya](https://github.com/vishalya), [maswin](https://github.com/maswin)
+
+### Topics, notes, action items, decisions
+
+
+* Release notes and automation still in progress, need reviews
+* Release blocked by missing availability from @martint or other BDLF who can help run release
+* mosabua explained complexity around Trino release
+* oneonestar - https://github.com/trinodb/trino-gateway/pull/740
+* andy vishal jaeho and mosabua - lets merge and fix if we find anything - done now by mosabua
+* https://github.com/trinodb/trino-gateway/pull/721 to merge, vishal to finish last change and then merge
+*  Vishal https://github.com/trinodb/trino-gateway/pull/741
+* is an important refactor that needs everyones attention
+* longer work so get in after 16
+* Andy brought up topic to discuss cluster stats for all nodes and best approach, 
+will look at trino endpoint expansion rather than implementing in gateway only
+* cluster tags / label - https://github.com/trinodb/trino-gateway/issues/409
+* Jaeho - https://github.com/trinodb/trino-gateway/issues/749
+* Discussed in group, seems like a bug in Trino to some, Jaeho will investigate more
 
 # Trino Gateway dev sync 6 Aug 2025
 
