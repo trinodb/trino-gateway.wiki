@@ -10,13 +10,13 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 # Trino Gateway dev sync 3 Sep 2025
 
-### Attendees
+**Attendees**
 
 [mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12),
 [andythsu](https://github.com/andythsu), [RoeyoOgen](https://github.com/RoeyoOgen),
 [vishalya](https://github.com/vishalya),
 
-### Topics, notes, action items, decisions
+**Topics, notes, action items, decisions**
 
 * Quick discussion of history server work and related UI
 * Follow up to Trino metrics endpoint discussion from Trino contributor call and slack
@@ -27,13 +27,13 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 # Trino Gateway dev sync 20 Aug 2025
 
-### Attendees
+**Attendees**
 
 [mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12),
 [andythsu](https://github.com/andythsu), [oneonestar](https://github.com/oneonestar),
 [vishalya](https://github.com/vishalya), [maswin](https://github.com/maswin)
 
-### Topics, notes, action items, decisions
+**Topics, notes, action items, decisions**
 
 * Release notes and automation still in progress, need reviews
 * Release blocked by missing availability from @martint or other BDLF who can help run release
@@ -52,13 +52,13 @@ will look at trino endpoint expansion rather than implementing in gateway only
 
 # Trino Gateway dev sync 6 Aug 2025
 
-### Attendees
+**Attendees**
 
 [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu), 
 [RoeyoOgen](https://github.com/RoeyoOgen), [oneonestar](https://github.com/oneonestar), 
 [vishalya](https://github.com/vishalya),
 
-### Topics, notes, action items, decisions
+**Topics, notes, action items, decisions**
 
 - RoeyoOgen - Waiting for release
 - andythsu - check on https://github.com/trinodb/trino-gateway/pull/741 PR regarding refactoring routingmanager
