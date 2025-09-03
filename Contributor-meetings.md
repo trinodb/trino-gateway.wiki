@@ -12,9 +12,18 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 ### Attendees
 
+[mosabua](https://github.com/mosabua), [Chaho12](https://github.com/Chaho12),
+[andythsu](https://github.com/andythsu), [RoeyoOgen](https://github.com/RoeyoOgen),
+[vishalya](https://github.com/vishalya),
+
 ### Topics, notes, action items, decisions
 
-* tbd
+* Quick discussion of history server work and related UI
+* Follow up to Trino metrics endpoint discussion from Trino contributor call and slack
+* Future replacement in Trino Gateway for resource groups in Trino
+* Rate limiting policy across resource groups in Trino 
+* Note to look at Kong for ideas https://konghq.com/products/kong-gateway
+* Request to get release notes PR reviewed and approved to allow release to proceed
 
 # Trino Gateway dev sync 20 Aug 2025
 
