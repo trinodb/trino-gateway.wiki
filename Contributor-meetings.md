@@ -8,6 +8,13 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
+# Trino Gateway dev sync 17 Sep 2025
+
+**Attendees**
+[vishalya](https://github.com/vishalya), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu)
+* Discussed the PR [refactoring Routingmanager](https://github.com/trinodb/trino-gateway/pull/741), Vishal highlighted the drawback of the intermediate abstract class when interface change which was the root cause of QueryCountbased router failed. Andy suggested to look into something similar to Trino SPI model
+* Andy discussed if we can separate the health check from collecting cluster stats, we will continue to discuss it further.
+
 # Trino Gateway dev sync 3 Sep 2025
 
 **Attendees**
