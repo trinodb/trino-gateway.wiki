@@ -12,8 +12,12 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Attendees**
 [vishalya](https://github.com/vishalya), [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu)
+
+**Topics, notes, action items, decisions**
+
 * Discussed the PR [refactoring Routingmanager](https://github.com/trinodb/trino-gateway/pull/741), Vishal highlighted the drawback of the intermediate abstract class when interface change which was the root cause of QueryCountbased router failed. Andy suggested to look into something similar to Trino SPI model
-* Andy discussed if we can separate the health check from collecting cluster stats, we will continue to discuss it further.
+* Andy raised the issue on whether health checks and cluster stats collection should be separated, especially since more APIs may be added in the future.
+  * We discussed that a configuration option could let users define which APIs to call, at what interval, and with what priority. This would help the gateway handle overlapping or inconsistent data across APIs by knowing which source to rely on. But we should discuss more about this.
 
 # Trino Gateway dev sync 3 Sep 2025
 
