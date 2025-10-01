@@ -8,6 +8,31 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
+# Trino Gateway dev sync 1 Oct 2025
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua), [vishalya](https://github.com/vishalya),
+[Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu)
+[oneonestar](https://github.com/oneonestar)
+
+**Topics, notes, action items, decisions**
+
+* Trino Gateway 16 release
+* Planning for 17 release
+  * will probably pull in airlift upgrade and Java 25, not sure how much work
+  * mosabua to work on release notes prep
+* mosabua to work on release automation, maybe also docker as done in docker-images repo
+* PR to switch to tarball needs review, testing and request to also get chart updated
+* Currently issue around JMX, incompatible with Trino 477, vishal to put pin in 
+  place to 476 and add docs that 477 is not supported for ClusterStatsJmxMonitor, 
+  might have to change approach after that
+* Vishal will finish off work on https://github.com/trinodb/trino-gateway/pull/748
+* Chaho12 to work with Vishal on https://github.com/trinodb/trino-gateway/pull/766
+* Longer discussion around compression, we will need to merge https://github.com/trinodb/trino-gateway/pull/765
+  Also work with Trino team to get the deactivation of compression in airlift removed
+* mosabua also mentioned work on trino-query-ui as component
+
 # Trino Gateway dev sync 17 Sep 2025
 
 **Attendees**
