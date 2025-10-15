@@ -8,6 +8,25 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
+# Trino Gateway dev sync 15 Oct 2025
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua), [vishalya](https://github.com/vishalya),
+[Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu)
+[oneonestar](https://github.com/oneonestar), [RoeyoOgen](https://github.com/RoeyoOgen),
+[maswin](https://github.com/maswin)
+
+**Topics, notes, action items, decisions**
+
+* Recap of plans for Java 25, tarball use, and Trino Gateway 17 release from last call
+* Mosabua and others to look and hopefully merge https://github.com/trinodb/trino-gateway/pull/713
+* mosabuacreated https://github.com/trinodb/trino-gateway/pull/772 for db storage of routing rules as base to implementation if anyone wants to work on it in the future
+* vishalya to review https://github.com/trinodb/trino-gateway/pull/741 
+* vishalya to review https://github.com/trinodb/trino-gateway/pull/776
+* maswin dicussed    https://github.com/trinodb/trino-gateway/pull/775
+* all discussed  https://github.com/trinodb/trino-gateway/pull/781 - probably too much overhead for something that can already be supported, maswin to look again
+
 # Trino Gateway dev sync 1 Oct 2025
 
 **Attendees**
