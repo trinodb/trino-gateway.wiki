@@ -8,7 +8,7 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
-# Trino Gateway dev sync 15 Oct 2025
+# Trino Gateway dev sync 29 Oct 2025
 
 **Attendees**
 
@@ -16,6 +16,23 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu)
 [oneonestar](https://github.com/oneonestar), [RoeyoOgen](https://github.com/RoeyoOgen),
 [maswin](https://github.com/maswin)
+
+**Topics, notes, action items, decisions**
+
+* Recap of confusion around specific endpoint for Trino Gateway in Trino, https://github.com/trinodb/trino/pull/26548
+* [Manfred mentors video tutorials](https://www.youtube.com/watch?v=fDKLYHCk4hw&list=PLHdo8mJLIMWALFrGgA6-wWcWgyZmjAex-) 
+* Trino Gateway 17 release notes starting this week
+* Trino Query UI and UI refactor to MUI in Trino Gateway
+* Final reviews towards merges for refactor PRs
+* Final review and merge from maswin (done now by mosabua)
+
+# Trino Gateway dev sync 15 Oct 2025
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua), [vishalya](https://github.com/vishalya),
+[Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu)
+[RoeyoOgen](https://github.com/RoeyoOgen),[maswin](https://github.com/maswin)
 
 **Topics, notes, action items, decisions**
 
