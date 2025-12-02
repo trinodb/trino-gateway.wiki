@@ -8,6 +8,29 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Meeting details are also announced on [slack](https://trino.io/slack) in the trino-gateway-dev channel
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 
+# Trino Gateway dev sync 26 Nov 2025
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua), [vishalya](https://github.com/vishalya),
+[Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu)
+[OmerRaifler](https://github.com/OmerRaifler), [EdenKik](https://github.com/EdenKik), Karan Bhatia
+
+**Topics, notes, action items, decisions**
+
+* release notes for 17 are in progress - mosabua
+* airbase and airlift upgrade - mosabua to review and merge - done now
+* upgrade to java 525 and more - done now by mosabua
+* Chaho12 https://github.com/trinodb/trino-gateway/pull/765 - close to finish
+* Chaho12 https://github.com/trinodb/trino-gateway/pull/766 - close to finish
+* omer interested in new release, mosabua after J25 and some merges, soon, before end of year if we somehow manage
+* karan - db connection pooling https://github.com/trinodb/trino-gateway/pull/800
+* edenkik - db routing rule work, mosabua confirmed that we want that, old PR just for reference, eden to work on it
+
+# Trino Gateway dev sync 12 Nov 2025
+
+Didnt happen.
+
 # Trino Gateway dev sync 29 Oct 2025
 
 **Attendees**
