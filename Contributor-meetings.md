@@ -13,6 +13,32 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 **Attendees**
 
+[mosabua](https://github.com/mosabua),
+[Chaho12](https://github.com/Chaho12), 
+[vishalya](https://github.com/vishalya),
+[andythsu](https://github.com/andythsu),
+[oneonestar](https://github.com/oneonestar), 
+[RoeyoOgen](https://github.com/RoeyoOgen),
+[kbhatianr](https://github.com/kbhatianr)
+
+**Topics, notes, action items, decisions**
+
+* mosabua asks for review and merge https://github.com/trinodb/trino-gateway/pull/719 
+* in prep / as help for https://github.com/trinodb/trino-gateway/pull/681
+* request for people to chime in at https://github.com/trinodb/trino-gateway/issues/799
+* we are okay with https://github.com/trinodb/trino-gateway/pull/805 but more review and testing will be needed
+* jaheo https://github.com/trinodb/trino-gateway/pull/766 ready to merge, done
+* jaeho - https://github.com/trinodb/trino-gateway/pull/765 still needs testing
+* vishal - add query text in as link or so in query history, annoying that its gone
+* karan (at NewRelic) - https://github.com/trinodb/trino-gateway/pull/800 needs review, 
+* mosabu to ping martint about CLA processing and release
+* karan to work with edenkik on db routing rule storage
+* Roey, Manfred, Vishal - Trino query ui and integrations and plans
+
+# Trino Gateway dev sync 26 Nov 2025
+
+**Attendees**
+
 [mosabua](https://github.com/mosabua), [vishalya](https://github.com/vishalya),
 [Chaho12](https://github.com/Chaho12), [andythsu](https://github.com/andythsu)
 [OmerRaifler](https://github.com/OmerRaifler), [EdenKik](https://github.com/EdenKik), Karan Bhatia
