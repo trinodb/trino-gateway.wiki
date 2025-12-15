@@ -9,7 +9,7 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 * **Support the dev sync work** by [sponsoring mosabua](https://github.com/sponsors/mosabua), details also in the [contributions tracker](https://github.com/simpligility/contributions)
 
-# Trino Gateway dev sync 26 Nov 2025
+# Trino Gateway dev sync 10 Dec 2025
 
 **Attendees**
 
