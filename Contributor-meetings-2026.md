@@ -13,9 +13,10 @@ See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
 # Trino Gateway dev sync 21 Jan 2026
 
+
 **Attendees**
 
-[mosabua](https://github.com/mosabua),
+[mosabua](https://github.com/mosabua) as host,
 [Chaho12](https://github.com/Chaho12), 
 [vishalya](https://github.com/vishalya),
 [andythsu](https://github.com/andythsu),
@@ -47,7 +48,6 @@ See minutes for meetings from 2025 and 2024 in separate wiki pages.
   * For example needed in https://github.com/trinodb/trino-gateway/pull/800
 * Discussed deactivation of query history storage PR and altenative storage in Valkey (not Redis)
 * Discussed JWT PR https://github.com/trinodb/trino-gateway/pull/812 
-
 
 # Trino Gateway dev sync 7 Jan 2026
 
