@@ -9,3 +9,41 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * Topics can be suggested prior to the event by updating this page, message on the slack channel, or during the meeting
 * **Support the dev sync work** by [sponsoring mosabua](https://github.com/sponsors/mosabua), details also in the [contributions tracker](https://github.com/simpligility/contributions)
 
+See minutes for meetings from 2025 and 2024 in separate wiki pages.
+
+# Trino Gateway dev sync 21 Jan 2026
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua),
+[Chaho12](https://github.com/Chaho12), 
+[vishalya](https://github.com/vishalya),
+[andythsu](https://github.com/andythsu),
+[oneonestar](https://github.com/oneonestar), 
+[OmerRaifler](https://github.com/OmerRaifler),
+[kbhatianr](https://github.com/kbhatianr)
+
+**Topics, notes, action items, decisions**
+
+* Release 17
+  * PR is ready
+  * Agreed to request release and if possible for access for Trino Gateway maintainer to cut release to remove dependency on Martin
+* Dep bump PR
+  * Talked about dependabot PRs from Yuya, more complex changes that are manually added need another reviewer 
+* Discussed PR to move to caffeine 
+  * https://github.com/trinodb/trino-gateway/pull/808
+  * Agree to merge after 17 release
+* Looked at issues and PRs list
+  * mosabua to look at adding stalebot for PRs and issues similar to Trino itself
+  * filed https://github.com/simpligility/contributions/issues/57
+* Looked at H2 removal
+  * mosabua pinged contributor
+  * https://github.com/trinodb/trino-gateway/pull/719 again and
+  *  maybe get merged after 17
+* Timezone drop down PR needs review and testing
+  * https://github.com/trinodb/trino-gateway/pull/805
+* CLAs need processing
+  * mosabua to ask for it 
+  * For example needed in https://github.com/trinodb/trino-gateway/pull/800
+* Discussed deactivation of query history storage PR and altenative storage in Valkey (not Redis)
+* Discussed JWT PR https://github.com/trinodb/trino-gateway/pull/812 
