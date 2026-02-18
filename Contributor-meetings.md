@@ -19,6 +19,10 @@ See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
 **Topics, notes, action items, decisions**
 
+* Trino Gateway 18
+  * RN PR in https://github.com/simpligility/contributions/issues/60
+
+
 
 # Trino Gateway dev sync 4 Feb 2026
 
