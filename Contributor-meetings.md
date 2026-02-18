@@ -16,13 +16,39 @@ See minutes for meetings from 2025 and 2024 in separate wiki pages.
 **Attendees**
 
 [mosabua](https://github.com/mosabua) as host,
+[oneonestar](https://github.com/oneonestar),
+[RoeyoOgen](https://github.com/RoeyoOgen),
+[vishalya](https://github.com/vishalya),
+[andythsu](https://github.com/andythsu),
+[maswin](https://github.com/maswin)
 
 **Topics, notes, action items, decisions**
 
 * Trino Gateway 18
   * RN PR in https://github.com/simpligility/contributions/issues/60
-
-
+  * Agreed to release at end of Feb and go with monthly release cycle to capture all the updates regularly
+* stale bot for issues
+  * https://github.com/trinodb/trino-gateway/pull/925
+  * agreed to proceed with this approach for now, maybe add good first issue label as exemption
+* Routing rules in db 
+  * Roey talked to Eden - nearly done with routing rules in db, will send PR
+* Propagate errors back from routing rules to user
+  * same as in external server
+  * but implement for file and db based routing rules to propagate errors back
+  * Roey will file issue
+  * Agreed that this is a good idea to implement
+* Resource group removal
+  * Andy to reach out to Yarden and potentially work on it 
+  * https://github.com/trinodb/trino-gateway/pull/713
+  * see https://github.com/trinodb/trino-gateway/issues/656
+* 
+  * https://github.com/trinodb/trino-gateway/pull/923
+  * Star requesting Andy to review, Vishal will also look as second maintainer
+* Discussed LLM use for routing
+* Discussed Trino MCP and related topics
+* Discussed AI use to autogenerate Grafana dashboard
+  * Related to grafana trino plugin PR and maintenace
+  * mosabua to reach out
 
 # Trino Gateway dev sync 4 Feb 2026
 
