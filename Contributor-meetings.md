@@ -42,6 +42,8 @@ See minutes for meetings from 2025 and 2024 in separate wiki pages.
   * need to merge https://github.com/airlift/airlift/pull/1583 first
   * then look at https://github.com/trinodb/trino-gateway/pull/765 and adapt
 * Roey mentioned https://github.com/trinodb/trino/discussions/23708#discussioncomment-11924383
+* Discussed resource groups removal 
+   * Agreed to close https://github.com/trinodb/trino-gateway/pull/713 and proceed with removal 
 
 # Trino Gateway dev sync 21 Jan 2026
 
