@@ -11,7 +11,7 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
-# Trino Gateway dev sync 4 Feb 2026
+# Trino Gateway dev sync 18 Feb 2026
 
 **Attendees**
 
@@ -19,8 +19,29 @@ See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
 **Topics, notes, action items, decisions**
 
-* Release 17 - DONE, feedback?
-* Release 18 plannning
+
+# Trino Gateway dev sync 4 Feb 2026
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua) as host,
+[Chaho12](https://github.com/Chaho12), 
+[oneonestar](https://github.com/oneonestar),
+[RoeyoOgen](https://github.com/RoeyoOgen),
+
+**Topics, notes, action items, decisions**
+
+* Release 17 completed
+  * successfully used new automation developed by electrum and mosabua
+  * first deployments successful
+* Release 18 planning
+  * will decide on schedule in next sync
+  * mosabua will work on release notes and mgt
+* Buffer size discussion
+  * see https://github.com/trinodb/trino-gateway/issues/749
+  * need to merge https://github.com/airlift/airlift/pull/1583 first
+  * then look at https://github.com/trinodb/trino-gateway/pull/765 and adapt
+* Roey mentioned https://github.com/trinodb/trino/discussions/23708#discussioncomment-11924383
 
 # Trino Gateway dev sync 21 Jan 2026
 
