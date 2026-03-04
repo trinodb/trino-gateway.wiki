@@ -15,6 +15,17 @@ See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
 **Attendees**
 
+
+
+**Topics, notes, action items, decisions**
+
+* Release 18 done
+* Release 19 next, development in progress
+
+# Trino Gateway dev sync 4 Mar 2026
+
+**Attendees**
+
 [mosabua](https://github.com/mosabua) as host,
 [Chaho12](https://github.com/Chaho12), 
 [vishalya](https://github.com/vishalya),
