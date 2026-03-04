@@ -11,6 +11,29 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
+# Trino Gateway dev sync 4 Mar 2026
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua) as host,
+[Chaho12](https://github.com/Chaho12), 
+[vishalya](https://github.com/vishalya),
+[andythsu](https://github.com/andythsu),
+[maswin](https://github.com/maswin)
+
+**Topics, notes, action items, decisions**
+
+* Trino Gateway 18
+  * Ready to go, mosabua will proceed after PR approval
+* Little progress overall on other PR reviews
+* Pinged wendigo on https://github.com/airlift/airlift/pull/1660 to unblock https://github.com/trinodb/trino-gateway/pull/765
+* chaho12 raised AI tooling and rules topic 
+  * will post in maintainer channel
+* maswin asked for feedback on tags use
+   * https://github.com/trinodb/trino-gateway/pull/947
+   * generally looks good
+   * needs user facing docs
+
 # Trino Gateway dev sync 18 Feb 2026
 
 **Attendees**
