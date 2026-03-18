@@ -11,6 +11,21 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
+# Trino Gateway dev sync 18 Mar 2026
+
+**Attendees**
+
+[vishalya](https://github.com/vishalya) as host,
+[oneonestar](https://github.com/oneonestar),
+[andythsu](https://github.com/andythsu),
+
+**Topics, notes, action items, decisions**
+
+* Trino Gateway 18
+  * is out and ready to use!
+* Andy will take a look at removing the resource groups
+
+
 # Trino Gateway dev sync 4 Mar 2026
 
 **Attendees**
