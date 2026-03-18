@@ -23,6 +23,7 @@ See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
 * Trino Gateway 18
   * is out and ready to use!
+* Discussed the changes in https://github.com/trinodb/trino-gateway/pull/923
 * Andy will take a look at removing the resource groups
 
 
