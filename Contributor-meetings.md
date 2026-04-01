@@ -26,18 +26,6 @@ See minutes for meetings from 2025 and 2024 in separate wiki pages.
 * Discussed the changes in https://github.com/trinodb/trino-gateway/pull/923
 * Andy will take a look at removing the resource groups
 
-
-# Trino Gateway dev sync 4 Mar 2026
-
-**Attendees**
-
-
-
-**Topics, notes, action items, decisions**
-
-* Release 18 done
-* Release 19 next, development in progress
-
 # Trino Gateway dev sync 4 Mar 2026
 
 **Attendees**
