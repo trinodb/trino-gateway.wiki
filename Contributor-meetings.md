@@ -11,6 +11,27 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
+# Trino Gateway dev sync 1 Apr 2026
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua) as host,
+[vishalya](https://github.com/vishalya),
+[oneonestar](https://github.com/oneonestar),
+[andythsu](https://github.com/andythsu),
+[oneonestar](https://github.com/oneonestar),
+[maswin](https://github.com/maswin),
+[RoeyoOgen](https://github.com/RoeyoOgen),
+
+**Topics, notes, action items, decisions**
+
+* Release 19, lets merge a few more PRs, maybe cut next week
+* Review and add resource group removal to 19, andy to complete db table concerns, team clarified desired setup
+* And db connection pooling - https://github.com/trinodb/trino-gateway/pull/791
+* Ideally get SQL vulnerability from UI merged, https://github.com/trinodb/trino-gateway/pull/999, waiting for CLA processing
+* Request from maswin to review https://github.com/trinodb/trino-gateway/pull/947
+* mosabua and others to look at https://github.com/trinodb/trino-gateway/pull/719/changes
+
 # Trino Gateway dev sync 18 Mar 2026
 
 **Attendees**
@@ -18,6 +39,7 @@ See minutes for meetings from 2025 and 2024 in separate wiki pages.
 [vishalya](https://github.com/vishalya) as host,
 [oneonestar](https://github.com/oneonestar),
 [andythsu](https://github.com/andythsu),
+[maswin](https://github.com/maswin),
 
 **Topics, notes, action items, decisions**
 
@@ -34,7 +56,8 @@ See minutes for meetings from 2025 and 2024 in separate wiki pages.
 [Chaho12](https://github.com/Chaho12), 
 [vishalya](https://github.com/vishalya),
 [andythsu](https://github.com/andythsu),
-[maswin](https://github.com/maswin)
+[maswin](https://github.com/maswin),
+[kbhatianr](https://github.com/kbhatianr),
 
 **Topics, notes, action items, decisions**
 
