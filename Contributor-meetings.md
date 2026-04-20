@@ -11,6 +11,29 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
+# Trino Gateway dev sync 15 Apr 2026
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua) as host,
+[vishalya](https://github.com/vishalya),
+[oneonestar](https://github.com/oneonestar),
+[andythsu](https://github.com/andythsu),
+[RoeyoOgen](https://github.com/RoeyoOgen),
+[kbhatianr](https://github.com/kbhatianr),
+[maswin](https://github.com/maswin),
+
+**Topics, notes, action items, decisions**
+
+* Release 19
+  * try to merge resource group removal after Andy finishes
+  * Ideally also add db conneciton pooling - https://github.com/trinodb/trino-gateway/pull/791
+  * But in the end not wait too long, things can go to 20
+* Following Trino we will not adopt Java 26, but will add testing (mosabua)
+* We need CLA processing at https://github.com/trinodb/trino-gateway/pull/999 - asked for CLA preocessing
+* Request from maswin to review https://github.com/trinodb/trino-gateway/pull/947
+*  mosabua to look at https://github.com/trinodb/trino-gateway/pull/719/changes , we might want to get resource group removal merged first and then rebase this
+
 # Trino Gateway dev sync 1 Apr 2026
 
 **Attendees**
@@ -19,7 +42,6 @@ See minutes for meetings from 2025 and 2024 in separate wiki pages.
 [vishalya](https://github.com/vishalya),
 [oneonestar](https://github.com/oneonestar),
 [andythsu](https://github.com/andythsu),
-[oneonestar](https://github.com/oneonestar),
 [maswin](https://github.com/maswin),
 [RoeyoOgen](https://github.com/RoeyoOgen),
 
