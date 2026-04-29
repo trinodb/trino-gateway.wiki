@@ -11,6 +11,20 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
+# Trino Gateway dev sync 29 Apr 2026
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua) as host,
+[RoeyoOgen](https://github.com/RoeyoOgen),
+
+**Topics, notes, action items, decisions**
+
+* Release 19
+* Merge of [forwarded header logic PR](https://github.com/trinodb/trino-gateway/pull/1005) - ✅ 
+* [Resource group removal PR](https://github.com/trinodb/trino-gateway/pull/969) - pinged other maintainers
+* [Apache Gravitino](https://gravitino.apache.org/)
+
 # Trino Gateway dev sync 15 Apr 2026
 
 **Attendees**
