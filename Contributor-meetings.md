@@ -42,7 +42,7 @@ See minutes for meetings from 2025 and 2024 in separate wiki pages.
   * Jaehoo to review again
   * CLA processed now
   * https://github.com/trinodb/trino-gateway/pull/999
-*  Avoid null cache writes for query routing mappings
+* Avoid null cache writes for query routing mappings
   * https://github.com/trinodb/trino-gateway/pull/963
   * Discussion if this is even valid
   * will follow up on PR 
