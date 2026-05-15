@@ -23,27 +23,31 @@ See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
 **Topics, notes, action items, decisions**
 
-* 19 release shipped
-* 20 in progress
-* skill used to maintain release notes
-* planned release date for middle of June
-https://github.com/trinodb/trino-gateway/pull/1029 - vishal
-
-
-
-Sppoling protocol support and issue around clean up segmeent files
-Look at https://github.com/trinodb/trino-gateway/issues/1033
-https://trino.io/docs/current/client/client-protocol.html#spooling-protocol
-
-
-https://github.com/trinodb/trino-gateway/pull/999
-
-20 release aim is middle of June
-
-
-Vishal looking for opinion of someone else https://github.com/trinodb/trino-gateway/pull/963
-https://github.com/trinodb/trino-gateway/issues/787
-Is this a real issue?
+* Releases
+   * 19 release shipped
+   * 20 in progress
+   * skill used to maintain release notes
+   * planned release date for middle of June
+* API PR
+   * https://github.com/trinodb/trino-gateway/pull/1029
+   * vishal to review, mosabua as well
+   * planned to be part of 20
+* Spooling protocol discuss
+   * segment files clean up seems to be broken
+   * not surprising since we never really tested spooling protocol yet
+   * https://github.com/trinodb/trino-gateway/issues/1033 and related issue
+   * there is a docs PR 
+   * we want similar page as https://trino.io/docs/current/client/client-protocol.html#spooling-protocol
+* Vulnerability PR
+  * Jaehoo to review again
+  * CLA processed now
+  * https://github.com/trinodb/trino-gateway/pull/999
+*  Avoid null cache writes for query routing mappings
+  * https://github.com/trinodb/trino-gateway/pull/963
+  * Discussion if this is even valid
+  * will follow up on PR 
+  * issue https://github.com/trinodb/trino-gateway/issues/787
+  * ideally get into release
 
 # Trino Gateway dev sync 29 Apr 2026
 
