@@ -15,7 +15,7 @@ See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
 tbd
 
-# Trino Gateway dev sync 11Jun 2026
+# Trino Gateway dev sync 11 Jun 2026
 
 tbd
 
