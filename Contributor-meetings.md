@@ -13,7 +13,16 @@ See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
 # Trino Gateway dev sync 24 Jun 2026
 
-tbd
+**Attendees**
+
+[mosabua](https://github.com/mosabua) as host,
+[andythsu](https://github.com/andythsu),
+
+**Topics, notes, action items, decisions**
+
+* 20 about to be cut
+* Aiming for 21 by end of July/ early August
+* Want to get spooling protocol and others in ideally
 
 # Trino Gateway dev sync 11 Jun 2026
 
