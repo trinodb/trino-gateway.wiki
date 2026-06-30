@@ -26,11 +26,20 @@ See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
 # Trino Gateway dev sync 11 Jun 2026
 
-tbd
+Cancelled
 
 # Trino Gateway dev sync 27 May 2026
 
-tbd
+[mosabua](https://github.com/mosabua) as host,
+[vishalya](https://github.com/vishalya),
+[nineinchnick](https://github.com/nineinchnick),
+[RoeyoOgen](https://github.com/RoeyoOgen),
+
+**Topics, notes, action items, decisions**
+
+* https://github.com/trinodb/trino-gateway/pull/1029 
+* https://github.com/trinodb/trino-gateway/pull/947
+* https://github.com/trinodb/trino-gateway/pull/1094 - merged
 
 # Trino Gateway dev sync 13 May 2026
 
