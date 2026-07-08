@@ -11,6 +11,22 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
+# Trino Gateway dev sync 8 Jul 2026
+
+**Attendees**
+
+[andythsu](https://github.com/andythsu), 
+[RoeyoOgen](https://github.com/RoeyoOgen),
+[Chaho12](https://github.com/Chaho12), 
+
+
+**Topics, notes, action items, decisions**
+
+* We started off with talking about https://github.com/trinodb/trino-gateway/pull/1165 , Chaho12 and RoeyoOgen asked more questions in the issue and the pr, but will review it later on.
+* Regarding [@Omer Raifler](https://trinodb.slack.com/team/U06BF92CABC)'s question - https://trinodb.slack.com/archives/C059KUNPTSP/p1783407904521909 and decided that he should just adhere to what is done in trino, attach relevant code and open a CR.
+* We also talked about Chaho12 wanting to add healthcheck compatibility for "ping-pong" to support https://kyuubi.apache.org/ as a backend for the gateway (will attach a pr with a detailed description)
+* Finally, out of scope a bit, but trino related about [@Yarden Cohen](https://trinodb.slack.com/team/U063AD59GJV)'s question https://trinodb.slack.com/archives/CGB0QHWSW/p1782312005666719
+
 # Trino Gateway dev sync 24 Jun 2026
 
 **Attendees**
