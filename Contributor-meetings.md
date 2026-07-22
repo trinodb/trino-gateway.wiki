@@ -24,7 +24,7 @@ See minutes for meetings from 2025 and 2024 in separate wiki pages.
 * Request from [Chaho12](https://github.com/Chaho12) to discuss and review support for https://kyuubi.apache.org/
 * Aim is to cut 21 release next week, end of July/early August
 * Omer requesting review for https://github.com/trinodb/trino-gateway/pull/1197
-* mosabua and vishalya will attempt to review and get some more PRs to merge
+* mosabua and vishalya will attempt to review some more PRs to merge
 
 # Trino Gateway dev sync 8 Jul 2026
 
