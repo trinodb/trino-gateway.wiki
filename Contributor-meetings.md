@@ -11,6 +11,21 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
+# Trino Gateway dev sync 22 Jul 2026
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua) as host,
+[vishalya](https://github.com/vishalya),
+[OmerRaifler](https://github.com/OmerRaifler),
+
+**Topics, notes, action items, decisions**
+
+* Request from [Chaho12](https://github.com/Chaho12) to discuss and review support for https://kyuubi.apache.org/
+* Aim is to cut 21 release next week, end of July/early August
+* Omer requesting review for https://github.com/trinodb/trino-gateway/pull/1197
+* mosabua and vishalya will attempt to review and get some more PRs to merge
+
 # Trino Gateway dev sync 8 Jul 2026
 
 **Attendees**
