@@ -11,6 +11,23 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
+# Trino Gateway dev sync 5 Aug 2026
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua) as host,
+[vishalya](https://github.com/vishalya),
+[Chaho12](https://github.com/Chaho12)
+
+**Topics, notes, action items, decisions**
+
+* LDAP PR from Jaehoo - merged after meeting - https://github.com/trinodb/trino-gateway/pull/1205
+* Agreed to proceed with release once RN PR is approved
+* https://github.com/trinodb/trino-gateway/pull/1188 - later - vishal review
+* https://github.com/trinodb/trino-gateway/pull/1170 - also good but for later
+* https://github.com/trinodb/trino-gateway/pull/1172/ for kyuubi, will proceed, Chaho12 will investigate more
+* Discussed https://github.com/trinodb/trino-gateway/issues/1217 - okay to proceed 
+
 # Trino Gateway dev sync 22 Jul 2026
 
 **Attendees**
