@@ -11,6 +11,35 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
+# Trino Gateway dev sync 19 Aug 2026
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua) as host,
+[vishalya](https://github.com/vishalya),
+[Chaho12](https://github.com/Chaho12)
+
+**Topics, notes, action items, decisions**
+
+* Multi-auth PR from LinkedIn https://github.com/trinodb/trino-gateway/pull/1170 - vishal to review and merge
+* https://github.com/trinodb/trino-gateway/pull/1188 oauth PR from LinkedIn - vishal to review
+* release notes PR to approve - jaehoo
+* discussed query result caching
+    * https://trinodb.slack.com/archives/CG9K9MX1V/p1784188600288829 (redis caching,  
+    * authentication would have to be resolved
+    * potentially use a separate cluster that is only for authentication and then does not run query)
+    * alternatively you could use cache in trino, only metadata cache though
+    * "iceberg.metadata-cache.enabled": "true",
+    * https://trino.io/docs/current/connector/iceberg.html#general-configuration
+    * probably use valkey
+    * might be an issue with more discussion
+    * mosabua to file, found old issues and revived that https://github.com/trinodb/trino-gateway/issues/606
+* jwt in trino - vishal
+    * can trino parse jwt claims and use for user properties and use for authorization,
+    * are properties standardized
+    * ask on core-dev slack channel
+* Discussed https://github.com/trinodb/trino-gateway/pull/963 more - after meeting - found invalid for newer version, closed
+
 # Trino Gateway dev sync 5 Aug 2026
 
 **Attendees**
