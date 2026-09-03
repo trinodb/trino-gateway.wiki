@@ -10,6 +10,19 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * **Support the dev sync work** by [sponsoring mosabua](https://github.com/sponsors/mosabua), details also in the [contributions tracker](https://github.com/simpligility/contributions)
 
 See minutes for meetings from 2025 and 2024 in separate wiki pages.
+# Trino Gateway dev sync 2 Sept 2026
+
+**Attendees**
+
+[vishalya](https://github.com/vishalya) as host,
+[Chaho12](https://github.com/Chaho12),
+[andythsu](https://github.com/andythsu)
+
+**Topics, notes, action items, decisions**
+
+* Discussed the PR# 1197 - LDAP domain scope control
+* Discussed the PR# 1156 - 404 vs 502 when proxying is scaled-down
+* Overall the list of PR is growing, we will need help from others to review the PRs
 
 # Trino Gateway dev sync 19 Aug 2026
 
