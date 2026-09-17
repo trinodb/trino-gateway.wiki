@@ -10,6 +10,20 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * **Support the dev sync work** by [sponsoring mosabua](https://github.com/sponsors/mosabua), details also in the [contributions tracker](https://github.com/simpligility/contributions)
 
 See minutes for meetings from 2025 and 2024 in separate wiki pages.
+# Trino Gateway dev sync - 16 Sept 2026
+
+**Attendees**
+vishalya (host), Chaho12, andythsu, RoeyoOgen
+ 
+**Topics, notes and action items**
+
+* Vishal and Roey will review the PR - https://github.com/trinodb/trino-gateway/pull/1258
+* Waiting for a response to the review comments - https://github.com/trinodb/trino-gateway/pull/1226
+* Vishal and Jaeho will review the PR. Targeting a merge before the next release - https://github.com/trinodb/trino-gateway/pull/1223
+* Stale PRs
+  * For stale or inactive PRs, maintainers may take ownership as needed.
+  * Review outstanding comments and help move the PRs toward a merge.
+
 # Trino Gateway dev sync 2 Sept 2026
 
 **Attendees**
