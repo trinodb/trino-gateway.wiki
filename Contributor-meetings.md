@@ -10,10 +10,44 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 * **Support the dev sync work** by [sponsoring mosabua](https://github.com/sponsors/mosabua), details also in the [contributions tracker](https://github.com/simpligility/contributions)
 
 See minutes for meetings from 2025 and 2024 in separate wiki pages.
+
 # Trino Gateway dev sync - 16 Sept 2026
 
 **Attendees**
-vishalya (host), Chaho12, andythsu, RoeyoOgen
+
+[mosabua](https://github.com/mosabua) as host, 
+[vishalya](https://github.com/vishalya) ,
+[chaho12](https://github.com/chaho12)
+
+**Topics, notes and action items**
+
+mosabua
+
+* Looking for review on https://github.com/trinodb/trino-gateway/pull/791 (since merged)
+* Looking for review on https://github.com/trinodb/trino-gateway/pull/1275 (since merged) 
+
+vishalya
+
+* Looking at  https://github.com/trinodb/trino-gateway/pull/1226
+
+chaho12
+
+* Requesting review of https://github.com/trinodb/trino-gateway/pull/1289 from a colleague
+colleage of him
+
+Others 
+
+* Team decided to ship release asap, mosabua to update release notes PR again, will ship once approved
+* Discussed https://github.com/trinodb/trino-gateway/pull/1156, vishalya and mosabua to look 
+
+# Trino Gateway dev sync - 16 Sept 2026
+
+**Attendees**
+
+[vishalya](https://github.com/vishalya) as host,
+[Chaho12](https://github.com/Chaho12),
+[andythsu](https://github.com/andythsu)
+[RoeyoOgen](https://github.com/RoeyoOgen)
  
 **Topics, notes and action items**
 
