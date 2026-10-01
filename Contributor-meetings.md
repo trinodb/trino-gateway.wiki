@@ -11,7 +11,7 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
-# Trino Gateway dev sync - 16 Sept 2026
+# Trino Gateway dev sync - 30 Sept 2026
 
 **Attendees**
 
