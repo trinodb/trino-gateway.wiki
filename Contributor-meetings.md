@@ -11,6 +11,18 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
+# Trino Gateway dev sync - 14 Oct 2026
+
+**Attendees**
+[chaho12](https://github.com/chaho12) as host,
+[RoeyoOgen](https://github.com/RoeyoOgen)
+
+**Topics, notes and action items**
+
+* Shared experience of seeing OOM in k8s pod, issue with native memory & malloc  https://github.com/trinodb/trino-gateway/issues/1332
+* Allow query to be parsed even without unqalified table/schema reference https://github.com/trinodb/trino-gateway/issues/1333
+* Suggest substituting the values into the SQL for execute/execute immediate queries https://github.com/trinodb/trino-gateway/issues/1334
+
 # Trino Gateway dev sync - 30 Sept 2026
 
 **Attendees**
