@@ -11,6 +11,24 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
+# Trino Gateway dev sync - 28 Oct 2026
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua) as host, 
+[vishalya](https://github.com/vishalya) ,
+[chaho12](https://github.com/chaho12)
+
+**Topics, notes and action items**
+
+* Discuss https://github.com/trinodb/trino-gateway/pull/1333 - agree to proceed 
+* Dicuss https://github.com/trinodb/trino-gateway/pull/1334 - agree to go with option a
+* https://github.com/trinodb/trino-gateway/pull/1305 mosabua address and merge
+* https://github.com/trinodb/trino-gateway/pull/1223 - needs updaeing
+* https://github.com/trinodb/trino-gateway/pull/1329 approved but needs updating
+* https://github.com/trinodb/trino-gateway/pull/718 - needs updating
+* Chat about Trino 484
+
 # Trino Gateway dev sync - 14 Oct 2026
 
 **Attendees**
