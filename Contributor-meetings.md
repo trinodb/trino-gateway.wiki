@@ -19,8 +19,6 @@ See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
 **Topics, notes and action items**
 
-**Topics, notes and action items**
-
 Follow-up from the last sync
 
 * https://github.com/trinodb/trino-gateway/pull/1390 for https://github.com/trinodb/trino-gateway/issues/1333 merged
