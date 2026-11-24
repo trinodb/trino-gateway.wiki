@@ -19,6 +19,63 @@ See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
 **Topics, notes and action items**
 
+**Topics, notes and action items**
+
+Follow-up from the last sync
+
+* https://github.com/trinodb/trino-gateway/pull/1390 for https://github.com/trinodb/trino-gateway/issues/1333 merged
+* https://github.com/trinodb/trino-gateway/pull/1305, https://github.com/trinodb/trino-gateway/pull/1223, https://github.com/trinodb/trino-gateway/pull/1329, and https://github.com/trinodb/trino-gateway/pull/718 merged
+* https://github.com/trinodb/trino-gateway/pull/1334 still open
+
+Trino Gateway 23 release
+
+* Release notes in https://github.com/trinodb/trino-gateway/pull/1351, current with all merged PRs
+* Agree which open PRs must go into the release, and a target date
+
+Decisions needed
+
+* Should form authentication always accept Basic authentication, or should it be possible to switch it off? https://github.com/trinodb/trino-gateway/issues/1483
+* Return HTTP 403 instead of 200 for authorization denials, and show a permission error in the web UI instead of logging out, likely the cause of https://github.com/trinodb/trino-gateway/issues/662 - https://github.com/trinodb/trino-gateway/issues/1484
+* Allow `/metrics` without authentication? Trino has no such option, and mosabua leans towards requiring authentication like Trino - https://github.com/trinodb/trino-gateway/pull/1450
+* Is the external routing service trusted like the Trino clusters, and should we document that or change the defaults for the `Authorization` header? https://github.com/trinodb/trino-gateway/pull/1419
+
+chaho12
+
+* Re-review https://github.com/trinodb/trino-gateway/pull/1443, https://github.com/trinodb/trino-gateway/pull/1450, https://github.com/trinodb/trino-gateway/pull/1451, and https://github.com/trinodb/trino-gateway/pull/1452, all comments addressed
+* https://github.com/trinodb/trino-gateway/pull/1405 - mosabua rebased it, added a shuffled check order and `monitor.threadPoolSize`, and approved. Merge after vishalya approves
+* https://github.com/trinodb/trino-gateway/pull/1419 - approved, add a separate commit that stops logging the header values from the external routing service, then merge
+
+vishalya
+
+* Re-review https://github.com/trinodb/trino-gateway/pull/1405, both requested changes are addressed with a test each
+
+mosabua
+
+* After https://github.com/trinodb/trino-gateway/pull/1405 merges, rebase https://github.com/trinodb/trino-gateway/pull/1455 and keep only the redirect change
+* Mark the drafts https://github.com/trinodb/trino-gateway/pull/1453, https://github.com/trinodb/trino-gateway/pull/1455, and https://github.com/trinodb/trino-gateway/pull/1458 ready for review
+* Close https://github.com/trinodb/trino-gateway/pull/1258 if https://github.com/trinodb/trino-gateway/pull/1442 is accepted
+
+Looking for reviews
+
+* https://github.com/trinodb/trino-gateway/pull/1376, https://github.com/trinodb/trino-gateway/pull/1441, https://github.com/trinodb/trino-gateway/pull/1442, https://github.com/trinodb/trino-gateway/pull/1449, and https://github.com/trinodb/trino-gateway/pull/1456
+* https://github.com/trinodb/trino-gateway/pull/1486 - docs for the user extraction of the request analyzer
+* https://github.com/trinodb/trino-gateway/pull/1409 - HTTPS and authentication dev runner
+* https://github.com/trinodb/trino-gateway/pull/1481 - Maven 3.10.2
+
+Merged since the last sync
+
+* https://github.com/trinodb/trino-gateway/pull/1403 - user from Trino OAuth2 refresh tokens
+* https://github.com/trinodb/trino-gateway/pull/1421 - user name index for the query history
+* https://github.com/trinodb/trino-gateway/pull/1374, https://github.com/trinodb/trino-gateway/pull/1377, https://github.com/trinodb/trino-gateway/pull/1439, and https://github.com/trinodb/trino-gateway/pull/1440 - security hardening, the trust model docs, and Amazon Corretto
+* https://github.com/trinodb/trino-gateway/pull/794, https://github.com/trinodb/trino-gateway/pull/1279, https://github.com/trinodb/trino-gateway/pull/1380, https://github.com/trinodb/trino-gateway/pull/1389, https://github.com/trinodb/trino-gateway/pull/1390, and https://github.com/trinodb/trino-gateway/pull/1418
+
+New issues for anyone to pick up
+
+* https://github.com/trinodb/trino-gateway/issues/1482 - query history page does not use indexes on Oracle
+* https://github.com/trinodb/trino-gateway/issues/1485 - split the web UI bundle into smaller chunks
+* https://github.com/trinodb/trino-gateway/issues/1460 - route by coordinator ID
+
+
 
 # Trino Gateway dev sync - 28 Oct 2026
 
