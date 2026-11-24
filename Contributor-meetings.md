@@ -11,6 +11,15 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
+# Trino Gateway dev sync - 25 Nov 2026
+
+**Attendees**
+
+[mosabua](https://github.com/mosabua) as host, 
+
+**Topics, notes and action items**
+
+
 # Trino Gateway dev sync - 28 Oct 2026
 
 **Attendees**
