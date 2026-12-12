@@ -11,9 +11,21 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
-# Trino Gateway dev sync - 25 Nov 2026
+# Trino Gateway dev sync - 10 Dec 2026
 
 **Attendees**
+
+[mosabua](https://github.com/mosabua) as host, 
+[vishalya](https://github.com/vishalya) ,
+[chaho12](https://github.com/chaho12)
+
+**Topics, notes and action items**
+
+* Trino Gateway 23 release
+   * Agreed to release on Monday latest
+   * Blog post and more afterwards
+
+# Trino Gateway dev sync - 25 Nov 2026
 
 **Attendees**
 
