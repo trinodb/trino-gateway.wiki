@@ -11,6 +11,12 @@ The Trino Gateway project organizes regular meetings with contributors to improv
 
 See minutes for meetings from 2025 and 2024 in separate wiki pages.
 
+# Trino Gateway dev sync - 6 Jan 2027
+
+**Topics, notes and action items**
+
+* Replace file-based routing rules storage with a startup import or migration step, [issue 1566](https://github.com/trinodb/trino-gateway/issues/1566)
+
 # Trino Gateway dev sync - 10 Dec 2026
 
 **Attendees**
